@@ -32,11 +32,11 @@ export function VisitUs({ onOpenEnquiry }: VisitUsProps) {
 
               <Quote className="mx-auto mt-6 h-6 w-6 text-[#B89867]/80" />
 
-              <p className="mt-6 font-serif text-2xl font-normal leading-snug text-[#2E201C] sm:text-4xl">
-                Recognized for replacing standard maida and heavy fondant with
-                house-roasted cashew-nut flour, delicate Silky Rose ganache, and
-                clean finishes topped with fresh flowers or macarons.
-              </p>
+              <blockquote className="mt-4 font-serif text-2xl font-normal italic leading-snug text-[#2E201C] sm:text-4xl">
+                “Bypassing heavy fondant and regular white flour, Coimbatore&apos;s
+                Cakes by Chocolates crafts naturally gluten-free cashew-flour cakes
+                and silky rose ganache with effortless simplicity.”
+              </blockquote>
 
               <div className="mx-auto mt-7 h-px w-16 bg-[#C9A87C]/45" />
 
