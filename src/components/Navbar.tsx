@@ -107,8 +107,8 @@ export function Navbar({ onOpenEnquiry }: NavbarProps) {
                 aria-current={isActive ? 'page' : undefined}
                 className={`whitespace-nowrap py-2 text-sm transition-colors duration-300 ${
                   isActive
-                    ? 'font-semibold text-[#8C525C]'
-                    : 'font-normal text-[#6E5B55] hover:text-[#2E201C]'
+                    ? 'font-semibold text-[#9A4256]'
+                    : 'font-normal text-[#7D6B65] hover:text-[#2E201C]'
                 }`}
               >
                 {link.label}
@@ -152,8 +152,8 @@ export function Navbar({ onOpenEnquiry }: NavbarProps) {
                   onClick={() => setMobileOpen(false)}
                   className={`py-1.5 text-sm transition-colors duration-300 ${
                     isActive
-                      ? 'font-semibold text-[#8C525C]'
-                      : 'font-normal text-[#6E5B55] hover:text-[#2E201C]'
+                      ? 'font-semibold text-[#9A4256]'
+                      : 'font-normal text-[#7D6B65] hover:text-[#2E201C]'
                   }`}
                 >
                   {link.label}
