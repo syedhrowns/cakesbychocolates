@@ -44,3 +44,83 @@ body {
 ::-webkit-scrollbar-thumb:hover {
   background: #b87882;
 }
+
+/* ==========================================================================
+   Leaflet Bakery Map Styling — Warm Ivory & Soft Rose-Blush Cartography
+   ========================================================================== */
+.bakery-map-tiles {
+  filter: sepia(0.08) saturate(0.82) hue-rotate(-12deg) contrast(0.98) brightness(1.02) !important;
+  transition: filter 0.4s ease;
+}
+
+/* Prevent Leaflet 1.9.4 Chromium tile blend artifact */
+.leaflet-container img.leaflet-tile {
+  mix-blend-mode: normal !important;
+}
+
+.custom-bakery-marker {
+  background: transparent;
+  border: none;
+}
+
+.bakery-pin-pulse {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bakery-pin-pulse::before {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 9999px;
+  background-color: rgba(154, 56, 80, 0.32);
+  animation: bakeryRadarPing 2.4s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+@keyframes bakeryRadarPing {
+  75%, 100% {
+    transform: scale(2.25);
+    opacity: 0;
+  }
+}
+
+.leaflet-popup-content-wrapper {
+  background: #ffffff !important;
+  color: #2e201c !important;
+  border: 1px solid rgba(140, 82, 92, 0.18) !important;
+  border-radius: 16px !important;
+  padding: 0 !important;
+  box-shadow: 0 14px 36px -10px rgba(46, 32, 28, 0.16) !important;
+  overflow: hidden;
+}
+
+.leaflet-popup-content {
+  margin: 0 !important;
+  line-height: 1.45 !important;
+}
+
+.leaflet-popup-tip {
+  background: #ffffff !important;
+  border: 1px solid rgba(140, 82, 92, 0.18) !important;
+  box-shadow: none !important;
+}
+
+.leaflet-container {
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif !important;
+  background-color: #fdf7f8 !important;
+  z-index: 10;
+}
+
+/* Allow native vertical page scrolling across the Leaflet map on mobile/touch screens */
+@media (max-width: 1023px) {
+  .leaflet-container,
+  .leaflet-pane,
+  .leaflet-tile-pane,
+  .leaflet-map-pane,
+  .leaflet-overlay-pane {
+    touch-action: pan-y !important;
+  }
+}

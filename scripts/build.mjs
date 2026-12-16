@@ -32,7 +32,9 @@ async function build() {
   const publicDir = path.join(rootDir, 'public');
   await copyDir(publicDir, distDir);
 
-  // 2. Compile Tailwind CSS
+  // 2. Compile Tailwind CSS (+ bundle Leaflet CSS cleanly before custom overrides)
+  const leafletCssPath = path.join(rootDir, 'node_modules', 'leaflet', 'dist', 'leaflet.css');
+  const leafletCss = await fs.readFile(leafletCssPath, 'utf8');
   const cssPath = path.join(rootDir, 'src', 'index.css');
   const rawCss = await fs.readFile(cssPath, 'utf8');
   const cssResult = await postcss([
@@ -42,7 +44,11 @@ async function build() {
     from: cssPath,
     to: path.join(distDir, 'styles.css'),
   });
-  await fs.writeFile(path.join(distDir, 'styles.css'), cssResult.css, 'utf8');
+  await fs.writeFile(
+    path.join(distDir, 'styles.css'),
+    `${leafletCss}\n${cssResult.css}`,
+    'utf8'
+  );
 
   // 3. Bundle TypeScript + React via pure-WASM esbuild
   await esbuild.build({

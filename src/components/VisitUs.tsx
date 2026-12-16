@@ -10,6 +10,7 @@ import {
 } from 'lucide-react';
 import { BUSINESS_INFO } from '../data/patisserieData';
 import { ScrollReveal } from './ScrollReveal';
+import { BakeryLeafletMap } from './BakeryLeafletMap';
 
 interface VisitUsProps {
   onOpenEnquiry: (subject?: string) => void;
@@ -190,136 +191,11 @@ export function VisitUs({ onOpenEnquiry }: VisitUsProps) {
           </ScrollReveal>
           </div>
 
-          {/* Minimal Warm Store Map Card */}
+          {/* Interactive Leaflet Map Card (Single Address Pin in Our Palette) */}
           <div className="lg:col-span-6">
           <ScrollReveal delayMs={100} className="h-full">
             <div className="flex h-full flex-col justify-between overflow-hidden rounded-3xl bg-[#FCF9F4] p-3 shadow-[0_18px_45px_-18px_rgba(46,32,28,0.1)]">
-              <div className="relative flex min-h-[360px] flex-1 flex-col justify-between overflow-hidden rounded-2xl bg-[#FDF7F8] p-6">
-                <svg
-                  viewBox="0 0 560 360"
-                  className="pointer-events-none absolute inset-0 h-full w-full"
-                  fill="none"
-                  xmlns="http://www.w3.org/2000/svg"
-                >
-                  <g stroke="#2E201C" strokeOpacity="0.06" strokeWidth="1">
-                    <line x1="0" y1="60" x2="560" y2="60" />
-                    <line x1="0" y1="120" x2="560" y2="120" />
-                    <line x1="0" y1="180" x2="560" y2="180" />
-                    <line x1="0" y1="240" x2="560" y2="240" />
-                    <line x1="0" y1="300" x2="560" y2="300" />
-                    <line x1="90" y1="0" x2="90" y2="360" />
-                    <line x1="180" y1="0" x2="180" y2="360" />
-                    <line x1="270" y1="0" x2="270" y2="360" />
-                    <line x1="360" y1="0" x2="360" y2="360" />
-                    <line x1="450" y1="0" x2="450" y2="360" />
-                  </g>
-                  <path
-                    d="M 40 275 L 520 115"
-                    stroke="#8C525C"
-                    strokeOpacity="0.35"
-                    strokeWidth="3"
-                  />
-                  <path
-                    d="M 110 35 L 220 330"
-                    stroke="#B89867"
-                    strokeOpacity="0.35"
-                    strokeWidth="2.2"
-                  />
-                  <path
-                    d="M 350 25 L 445 335"
-                    stroke="#2E201C"
-                    strokeOpacity="0.12"
-                    strokeWidth="1.5"
-                  />
-                  <path
-                    d="M 70 120 L 490 245"
-                    stroke="#2E201C"
-                    strokeOpacity="0.1"
-                    strokeWidth="1.5"
-                  />
-                  <text
-                    x="325"
-                    y="156"
-                    fill="#8C525C"
-                    fontSize="10"
-                    fontWeight="600"
-                    letterSpacing="2"
-                    transform="rotate(-18 325 156)"
-                  >
-                    VKK MENON ROAD
-                  </text>
-                  <text
-                    x="125"
-                    y="110"
-                    fill="#6E5B55"
-                    fontSize="9"
-                    letterSpacing="1.5"
-                    transform="rotate(71 125 110)"
-                  >
-                    100 FEET RD · GANDHIPURAM
-                  </text>
-                  <text
-                    x="388"
-                    y="285"
-                    fill="#6E5B55"
-                    fontSize="9"
-                    letterSpacing="1.5"
-                  >
-                    NEW SIDDHAPUDUR
-                  </text>
-
-                  <circle
-                    cx="285"
-                    cy="193"
-                    r="34"
-                    stroke="#8C525C"
-                    strokeOpacity="0.22"
-                    strokeWidth="1"
-                  />
-                  <circle
-                    cx="285"
-                    cy="193"
-                    r="18"
-                    fill="#8C525C"
-                    fillOpacity="0.14"
-                    stroke="#8C525C"
-                    strokeWidth="1.5"
-                  />
-                  <circle cx="285" cy="193" r="6" fill="#8C525C" />
-                </svg>
-
-                <div className="relative z-10 flex items-center justify-between">
-                  <span className="rounded-full bg-white/95 px-3.5 py-1 text-xs font-medium text-[#8C525C] shadow-sm">
-                    Coimbatore Store Map
-                  </span>
-                  <span className="text-xs font-medium tabular-nums text-[#6E5B55]">
-                    PIN 641044
-                  </span>
-                </div>
-
-                <div className="relative z-10 mt-auto flex flex-wrap items-end justify-between gap-4 rounded-2xl bg-white/95 p-4 shadow-sm backdrop-blur-md">
-                  <div>
-                    <p className="text-xs font-medium text-[#9C616B]">
-                      Cakes by Chocolates
-                    </p>
-                    <p className="mt-1 font-serif text-xl font-medium text-[#2E201C]">
-                      797, Tanny&apos;s B Enclave
-                    </p>
-                    <p className="text-xs text-[#6E5B55]">
-                      VKK Menon Rd · Siddhapudur · Near Gandhipuram
-                    </p>
-                  </div>
-                  <a
-                    href={BUSINESS_INFO.mapsUrl}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="inline-flex items-center gap-2 rounded-full bg-[#8C525C] px-4 py-2 text-xs font-medium text-[#FFFFFF] transition-colors hover:bg-[#2E201C]"
-                  >
-                    <Navigation className="h-3 w-3" />
-                    <span>Open Google Maps</span>
-                  </a>
-                </div>
-              </div>
+              <BakeryLeafletMap />
 
               <div className="flex flex-wrap items-center justify-between gap-4 px-3 pt-4 pb-2">
                 <div>
@@ -331,7 +207,7 @@ export function VisitUs({ onOpenEnquiry }: VisitUsProps) {
                   </p>
                 </div>
                 <span className="text-xs font-medium tabular-nums text-[#8C525C]">
-                  11.019° N · 76.968° E
+                  11.020° N · 76.968° E
                 </span>
               </div>
             </div>
