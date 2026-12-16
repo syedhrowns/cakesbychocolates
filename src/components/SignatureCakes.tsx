@@ -1,5 +1,6 @@
 import { ArrowUpRight } from 'lucide-react';
 import { SIGNATURE_CAKES } from '../data/patisserieData';
+import { ScrollReveal } from './ScrollReveal';
 
 interface SignatureCakesProps {
   onOpenEnquiry: (subject?: string) => void;
@@ -30,10 +31,10 @@ export function SignatureCakes({ onOpenEnquiry }: SignatureCakesProps) {
         </div>
 
         <div className="mt-12 grid gap-8 lg:grid-cols-3">
-          {SIGNATURE_CAKES.map((cake) => (
+          {SIGNATURE_CAKES.map((cake, idx) => (
+            <ScrollReveal key={cake.id} delayMs={idx * 90}>
             <article
-              key={cake.id}
-              className="group flex flex-col justify-between overflow-hidden rounded-3xl bg-[#FCF9F4] shadow-[0_16px_42px_-18px_rgba(46,32,28,0.1)]"
+              className="group flex h-full flex-col justify-between overflow-hidden rounded-3xl bg-[#FCF9F4] shadow-[0_16px_42px_-18px_rgba(46,32,28,0.1)]"
             >
               <div>
                 <div className="relative aspect-[4/5] overflow-hidden bg-[#FAF0F2]">
@@ -74,6 +75,7 @@ export function SignatureCakes({ onOpenEnquiry }: SignatureCakesProps) {
                 </button>
               </div>
             </article>
+            </ScrollReveal>
           ))}
         </div>
       </div>

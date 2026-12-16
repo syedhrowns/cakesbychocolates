@@ -9,6 +9,7 @@ import {
   Quote,
 } from 'lucide-react';
 import { BUSINESS_INFO } from '../data/patisserieData';
+import { ScrollReveal } from './ScrollReveal';
 
 interface VisitUsProps {
   onOpenEnquiry: (subject?: string) => void;
@@ -17,31 +18,46 @@ interface VisitUsProps {
 export function VisitUs({ onOpenEnquiry }: VisitUsProps) {
   return (
     <>
-      {/* Press & Guest Reviews — Light Champagne Linen */}
+      {/* Press & Guest Reviews — Light Champagne Linen with Minimal Rich The Hindu Editorial Highlight */}
       <section className="relative overflow-x-clip bg-[#F7F3EC] py-20 lg:py-24">
-        <div className="mx-auto max-w-5xl px-6 text-center lg:px-10">
-          <Quote className="mx-auto h-7 w-7 text-[#9C616B]/75" />
-          <blockquote className="mt-6 font-serif text-3xl font-normal italic leading-snug text-[#2E201C] sm:text-4xl">
-            “Bypassing heavy fondant and regular white flour, Coimbatore&apos;s
-            Cakes by Chocolates crafts naturally gluten-free cashew-flour cakes
-            and silky rose ganache with effortless simplicity.”
-          </blockquote>
-          <p className="mt-6 text-xs font-medium text-[#8C525C]">
-            Featured in The Hindu · Loved Across Coimbatore
-          </p>
+        <div className="mx-auto max-w-4xl px-6 lg:px-10">
+          <ScrollReveal>
+            <div className="rounded-3xl bg-[#FFFFFF]/90 px-6 py-12 text-center shadow-[0_20px_50px_-24px_rgba(184,152,103,0.38)] ring-1 ring-[#C9A87C]/35 sm:px-12 sm:py-14">
+              <div className="inline-flex items-center gap-2.5 rounded-full bg-[#FCF9F4] px-4 py-1.5 ring-1 ring-[#C9A87C]/35">
+                <span className="h-1.5 w-1.5 rounded-full bg-[#B89867]" />
+                <span className="text-[11px] font-medium uppercase tracking-[0.2em] text-[#8E6F40]">
+                  Featured in The Hindu
+                </span>
+              </div>
 
-          <div className="mt-9 flex flex-wrap items-center justify-center gap-3 text-xs text-[#6E5B55]">
-            <span className="rounded-full bg-[#FFFFFF] px-4 py-2 font-medium shadow-sm">
-              {BUSINESS_INFO.ratings.justdial} ·{' '}
-              {BUSINESS_INFO.ratings.justdialCount} (Justdial)
-            </span>
-            <span className="rounded-full bg-[#FFFFFF] px-4 py-2 font-medium shadow-sm">
-              Siddhapudur · Near Gandhipuram
-            </span>
-            <span className="rounded-full bg-[#FFFFFF] px-4 py-2 font-medium shadow-sm">
-              Freshly Baked Walk-In Store
-            </span>
-          </div>
+              <Quote className="mx-auto mt-6 h-6 w-6 text-[#B89867]/80" />
+
+              <blockquote className="mt-4 font-serif text-2xl font-normal italic leading-snug text-[#2E201C] sm:text-4xl">
+                “Bypassing heavy fondant and regular white flour, Coimbatore&apos;s
+                Cakes by Chocolates crafts naturally gluten-free cashew-flour cakes
+                and silky rose ganache with effortless simplicity.”
+              </blockquote>
+
+              <div className="mx-auto mt-7 h-px w-16 bg-[#C9A87C]/45" />
+
+              <p className="mt-5 font-serif text-lg tracking-wide text-[#2E201C]">
+                The Hindu <span className="text-[#8C525C]">· Culinary Feature</span>
+              </p>
+
+              <div className="mt-8 flex flex-wrap items-center justify-center gap-3 text-xs text-[#6E5B55]">
+                <span className="rounded-full bg-[#FCF9F4] px-4 py-2 font-medium ring-1 ring-[#C9A87C]/30">
+                  {BUSINESS_INFO.ratings.justdial} ·{' '}
+                  {BUSINESS_INFO.ratings.justdialCount} (Justdial)
+                </span>
+                <span className="rounded-full bg-[#FCF9F4] px-4 py-2 font-medium ring-1 ring-[#C9A87C]/30">
+                  Siddhapudur · Near Gandhipuram
+                </span>
+                <span className="rounded-full bg-[#FCF9F4] px-4 py-2 font-medium ring-1 ring-[#C9A87C]/30">
+                  Freshly Baked Walk-In Store
+                </span>
+              </div>
+            </div>
+          </ScrollReveal>
         </div>
       </section>
 
@@ -52,6 +68,7 @@ export function VisitUs({ onOpenEnquiry }: VisitUsProps) {
       >
         <div className="mx-auto grid max-w-7xl gap-12 px-6 lg:grid-cols-12 lg:px-10">
           <div className="lg:col-span-6">
+          <ScrollReveal>
             <p className="text-xs font-medium text-[#9C616B]">
               Visit Our Bakery · Coimbatore
             </p>
@@ -183,10 +200,12 @@ export function VisitUs({ onOpenEnquiry }: VisitUsProps) {
                 <span>{BUSINESS_INFO.instagramHandle}</span>
               </a>
             </div>
+          </ScrollReveal>
           </div>
 
           {/* Minimal Warm Store Map Card */}
           <div className="lg:col-span-6">
+          <ScrollReveal delayMs={100} className="h-full">
             <div className="flex h-full flex-col justify-between overflow-hidden rounded-3xl bg-[#FCF9F4] p-3 shadow-[0_18px_45px_-18px_rgba(46,32,28,0.1)]">
               <div className="relative flex min-h-[360px] flex-1 flex-col justify-between overflow-hidden rounded-2xl bg-[#FDF7F8] p-6">
                 <svg
@@ -329,6 +348,7 @@ export function VisitUs({ onOpenEnquiry }: VisitUsProps) {
                 </span>
               </div>
             </div>
+          </ScrollReveal>
           </div>
         </div>
       </section>

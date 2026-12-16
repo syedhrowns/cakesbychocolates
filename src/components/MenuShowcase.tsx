@@ -4,6 +4,7 @@ import {
   MenuCategory,
   VANILLA_SCOOP_ADDON,
 } from '../data/patisserieData';
+import { ScrollReveal } from './ScrollReveal';
 
 interface MenuShowcaseProps {
   onOpenEnquiry: (subject?: string) => void;
@@ -130,7 +131,7 @@ export function MenuShowcase({ onOpenEnquiry }: MenuShowcaseProps) {
 
                 {/* Right Clean Minimal Menu Cards (No repetitive photos) */}
                 <div className="space-y-5 lg:col-span-7">
-                  {items.map((item) => {
+                  {items.map((item, idx) => {
                     const withScoop = Boolean(
                       item.supportsVanillaScoop && scoopMap[item.id]
                     );
@@ -139,10 +140,10 @@ export function MenuShowcase({ onOpenEnquiry }: MenuShowcaseProps) {
                       (withScoop ? VANILLA_SCOOP_ADDON.price : 0);
 
                     return (
-                      <article
-                        key={item.id}
-                        className="rounded-3xl bg-[#FCF9F4] p-6 shadow-[0_8px_24px_-14px_rgba(46,32,28,0.08)] transition-all duration-200 hover:bg-[#FAF0F2]/75 sm:p-7"
-                      >
+                      <ScrollReveal key={item.id} delayMs={Math.min(idx * 55, 220)}>
+                        <article
+                          className="rounded-3xl bg-[#FCF9F4] p-6 shadow-[0_8px_24px_-14px_rgba(46,32,28,0.08)] transition-all duration-200 hover:bg-[#FAF0F2]/75 sm:p-7"
+                        >
                         <div className="flex items-start justify-between gap-4">
                           <div className="flex items-center gap-2.5">
                             {/* Dietary Indicator */}
@@ -231,6 +232,7 @@ export function MenuShowcase({ onOpenEnquiry }: MenuShowcaseProps) {
                           </label>
                         )}
                       </article>
+                      </ScrollReveal>
                     );
                   })}
                 </div>

@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { MessageSquare, Sparkles } from 'lucide-react';
 import { CUPCAKE_CONFIG } from '../data/patisserieData';
+import { ScrollReveal } from './ScrollReveal';
 
 interface CupcakeBarProps {
   onOpenEnquiry: (subject?: string) => void;
@@ -40,7 +41,8 @@ export function CupcakeBar({ onOpenEnquiry }: CupcakeBarProps) {
         <div className="grid items-start gap-10 lg:grid-cols-12 lg:gap-12">
           {/* Left Preview Card */}
           <div className="lg:col-span-5">
-            <div className="overflow-hidden rounded-3xl bg-[#FFFFFF] shadow-[0_18px_45px_-18px_rgba(46,32,28,0.1)]">
+            <ScrollReveal>
+              <div className="overflow-hidden rounded-3xl bg-[#FFFFFF] shadow-[0_18px_45px_-18px_rgba(46,32,28,0.1)]">
               <div className="relative aspect-[4/3] overflow-hidden">
                 <img
                   src="/images/cupcake-atelier.jpg"
@@ -101,10 +103,13 @@ export function CupcakeBar({ onOpenEnquiry }: CupcakeBarProps) {
                 </div>
               </div>
             </div>
+            </ScrollReveal>
           </div>
 
           {/* Right Builder Controls */}
-          <div className="space-y-8 rounded-3xl bg-[#FFFFFF] p-6 shadow-[0_18px_45px_-18px_rgba(46,32,28,0.08)] sm:p-8 lg:col-span-7">
+          <div className="lg:col-span-7">
+          <ScrollReveal delayMs={100}>
+          <div className="space-y-8 rounded-3xl bg-[#FFFFFF] p-6 shadow-[0_18px_45px_-18px_rgba(46,32,28,0.08)] sm:p-8">
             {/* Step 1: Base */}
             <div>
               <p className="text-xs font-medium text-[#8C525C]">
@@ -236,6 +241,8 @@ export function CupcakeBar({ onOpenEnquiry }: CupcakeBarProps) {
                 <span>Enquire for Cupcakes</span>
               </button>
             </div>
+          </div>
+          </ScrollReveal>
           </div>
         </div>
       </div>
