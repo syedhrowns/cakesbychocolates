@@ -70,7 +70,7 @@ export const BUSINESS_INFO = {
   facebookUrl: 'https://www.facebook.com/cakesbychocolates/',
   mapsUrl:
     'https://www.google.com/maps/search/?api=1&query=Cakes+by+Chocolates+797+VKK+Menon+Rd+Siddhapudur+Coimbatore+641044',
-  coordinates: [11.02021, 76.9678] as [number, number],
+  coordinates: [11.0187, 76.9735] as [number, number],
   hours: {
     store: 'Open Daily · 9:00 AM – 11:00 PM',
     note: 'Walk-in bakery & custom celebration cake consultations',

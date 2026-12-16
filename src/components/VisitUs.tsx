@@ -207,7 +207,7 @@ export function VisitUs({ onOpenEnquiry }: VisitUsProps) {
                   </p>
                 </div>
                 <span className="text-xs font-medium tabular-nums text-[#8C525C]">
-                  11.020° N · 76.968° E
+                  11.019° N · 76.974° E
                 </span>
               </div>
             </div>
