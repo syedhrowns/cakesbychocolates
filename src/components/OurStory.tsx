@@ -19,18 +19,18 @@ export function OurStory() {
             <div className="overflow-hidden rounded-3xl bg-[#FFFFFF] p-3 shadow-[0_18px_45px_-18px_rgba(46,32,28,0.1)]">
               <div className="overflow-hidden rounded-2xl">
                 <img
-                  src="/images/story-cashew-craft.jpg"
-                  alt="Finely ground cashew flour in stoneware bowl beside whole roasted cashews, dark chocolate squares, and a slice of rose cake"
+                  src="/images/story-kaju-chocolate.jpg"
+                  alt="Diamond-cut silver-leaf kaju katli and whole roasted cashews beside a bowl of tempered dark chocolate ganache and pastry whisk"
                   className="aspect-[4/4.6] w-full object-cover object-center transition-transform duration-700 hover:scale-[1.03]"
                 />
               </div>
               <div className="flex items-center justify-between px-3 pt-4 pb-2">
                 <div>
                   <p className="font-serif text-xl font-medium text-[#2E201C]">
-                    Roasted Cashew &amp; Chocolate
+                    Kaju Katli &amp; Tempered Chocolate
                   </p>
                   <p className="text-xs text-[#6E5B55]">
-                    House-ground nut flour · Zero refined maida
+                    Cashew-nut flour craft · Singapore-trained patisserie
                   </p>
                 </div>
                 <span className="rounded-full bg-[#FAF0F2] px-3 py-1 text-xs font-medium text-[#8C525C]">
