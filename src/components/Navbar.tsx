@@ -165,7 +165,7 @@ export function Navbar({ onOpenEnquiry }: NavbarProps) {
           <span
             aria-hidden="true"
             data-scrollspy-line="true"
-            className="pointer-events-none absolute bottom-0 left-0 h-[2px] rounded-full bg-gradient-to-r from-[#C9A87C] via-[#8C525C] to-[#C9A87C]"
+            className="pointer-events-none absolute bottom-0 left-0 h-[1.5px] rounded-full bg-gradient-to-r from-[#C8949E] via-[#8C525C] to-[#C8949E]"
             style={{
               width: `${indicator.width}px`,
               transform: `translate3d(${indicator.left}px, 0, 0)`,
