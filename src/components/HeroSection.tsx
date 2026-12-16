@@ -88,7 +88,7 @@ export function HeroSection({ onOpenEnquiry }: HeroSectionProps) {
           </div>
 
           {/* Light Editorial Metrics */}
-          <div className="mt-11 grid grid-cols-3 items-start gap-5 pt-2">
+          <div className="mt-11 grid grid-cols-3 gap-5 pt-2">
             <div>
               <p className="font-serif text-2xl font-semibold tabular-nums text-[#8C525C] sm:text-3xl">
                 35% – 55%
@@ -105,15 +105,12 @@ export function HeroSection({ onOpenEnquiry }: HeroSectionProps) {
                 {BUSINESS_INFO.ratings.justdialCount} on Justdial
               </p>
             </div>
-            <div className="rounded-2xl bg-[#FFFFFF]/80 px-3.5 py-2.5 ring-1 ring-[#C9A87C]/40 shadow-[0_8px_24px_-16px_rgba(184,152,103,0.45)]">
-              <div className="flex items-center gap-1.5">
-                <span className="h-1.5 w-1.5 rounded-full bg-[#B89867]" />
-                <span className="text-[10px] font-medium uppercase tracking-[0.16em] text-[#9E7B48]">
-                  Featured In
-                </span>
-              </div>
-              <p className="mt-0.5 font-serif text-xl font-semibold tracking-wide text-[#2E201C] sm:text-2xl">
+            <div>
+              <p className="font-serif text-2xl font-semibold text-[#8C525C] sm:text-3xl">
                 The Hindu
+              </p>
+              <p className="mt-1 text-xs text-[#6E5B55]">
+                Featured Cashew Cakes
               </p>
             </div>
           </div>
