@@ -165,7 +165,7 @@ export function Navbar({ onOpenEnquiry }: NavbarProps) {
           <span
             aria-hidden="true"
             data-scrollspy-line="true"
-            className="pointer-events-none absolute bottom-0 left-0 h-[1.5px] rounded-full bg-gradient-to-r from-[#C8949E] via-[#8C525C] to-[#C8949E]"
+            className="pointer-events-none absolute bottom-0 left-0 h-[1px] rounded-full bg-[#2E201C]/75"
             style={{
               width: `${indicator.width}px`,
               transform: `translate3d(${indicator.left}px, 0, 0)`,
@@ -209,9 +209,9 @@ export function Navbar({ onOpenEnquiry }: NavbarProps) {
                   key={link.href}
                   href={link.href}
                   onClick={() => setMobileOpen(false)}
-                  className={`inline-block w-fit border-b-2 py-1.5 text-sm transition-colors ${
+                  className={`inline-block w-fit border-b py-1.5 text-sm transition-colors ${
                     isActive
-                      ? 'border-[#8C525C] font-medium text-[#8C525C]'
+                      ? 'border-[#2E201C]/75 font-medium text-[#8C525C]'
                       : 'border-transparent font-normal text-[#6E5B55] hover:text-[#2E201C]'
                   }`}
                 >
