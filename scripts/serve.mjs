@@ -47,6 +47,6 @@ const server = http.createServer(async (req, res) => {
   }
 });
 
-server.listen(port, '127.0.0.1', () => {
-  console.log(`Cakes by Chocolates preview server running at http://127.0.0.1:${port}`);
+server.listen(port, () => {
+  console.log(`Cakes by Chocolates preview server running at http://localhost:${port}`);
 });
