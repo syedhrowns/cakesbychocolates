@@ -7,7 +7,6 @@ import { CupcakeBar } from './components/CupcakeBar';
 import { SignatureCakes } from './components/SignatureCakes';
 import { VisitUs } from './components/VisitUs';
 import { EnquiryModal } from './components/EnquiryModal';
-import { ScrollProgressBar } from './components/ScrollProgressBar';
 
 export function App() {
   const [enquiryOpen, setEnquiryOpen] = useState(false);
@@ -22,7 +21,6 @@ export function App() {
 
   return (
     <div className="min-h-screen bg-[#FFFFFF] text-[#2E201C]">
-      <ScrollProgressBar />
       <Navbar onOpenEnquiry={handleOpenEnquiry} />
       <main>
         <HeroSection onOpenEnquiry={handleOpenEnquiry} />
