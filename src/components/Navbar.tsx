@@ -282,7 +282,7 @@ export function Navbar({ onOpenEnquiry }: NavbarProps) {
         <nav
           ref={navRef}
           aria-label="Primary Navigation"
-          className="hidden items-center justify-center gap-7 lg:flex xl:gap-9"
+          className="relative hidden items-center justify-center gap-7 lg:flex xl:gap-9"
         >
           {NAV_LINKS.map((link) => {
             const isActive = activeSection === link.id;
