@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { Menu, MessageSquare, X } from 'lucide-react';
 
 interface NavbarProps {
@@ -16,6 +16,31 @@ const NAV_LINKS = [
 export function Navbar({ onOpenEnquiry }: NavbarProps) {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [activeSection, setActiveSection] = useState<string>('');
+  const [indicator, setIndicator] = useState<{
+    left: number;
+    width: number;
+    visible: boolean;
+  }>({ left: 0, width: 0, visible: false });
+
+  const linkRefs = useRef<Record<string, HTMLAnchorElement | null>>({});
+
+  const updateIndicator = useCallback((sectionId: string) => {
+    if (!sectionId) {
+      setIndicator((prev) => ({ ...prev, visible: false }));
+      return;
+    }
+    const el = linkRefs.current[sectionId];
+    if (!el) return;
+    setIndicator({
+      left: el.offsetLeft,
+      width: el.offsetWidth,
+      visible: true,
+    });
+  }, []);
+
+  useEffect(() => {
+    updateIndicator(activeSection);
+  }, [activeSection, updateIndicator]);
 
   useEffect(() => {
     let rafId = 0;
@@ -25,13 +50,11 @@ export function Navbar({ onOpenEnquiry }: NavbarProps) {
       const docHeight = document.documentElement.scrollHeight;
       const winHeight = window.innerHeight;
 
-      // If near the very bottom of the page, activate the final section
       if (scrollY + winHeight >= docHeight - 60) {
         setActiveSection('visit');
         return;
       }
 
-      // Trigger point slightly below the fixed header
       const offset = 150;
       let current = '';
 
@@ -45,7 +68,6 @@ export function Navbar({ onOpenEnquiry }: NavbarProps) {
         }
       }
 
-      // If scrolled past the top of a section but between sections, pick the latest passed
       if (!current) {
         for (const link of NAV_LINKS) {
           const el = document.getElementById(link.id);
@@ -65,16 +87,33 @@ export function Navbar({ onOpenEnquiry }: NavbarProps) {
       rafId = window.requestAnimationFrame(detectActiveSection);
     };
 
+    const onResize = () => {
+      detectActiveSection();
+      setActiveSection((curr) => {
+        updateIndicator(curr);
+        return curr;
+      });
+    };
+
     detectActiveSection();
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(() => {
+        setActiveSection((curr) => {
+          updateIndicator(curr);
+          return curr;
+        });
+      });
+    }
+
     window.addEventListener('scroll', onScroll, { passive: true });
-    window.addEventListener('resize', onScroll, { passive: true });
+    window.addEventListener('resize', onResize, { passive: true });
 
     return () => {
       window.cancelAnimationFrame(rafId);
       window.removeEventListener('scroll', onScroll);
-      window.removeEventListener('resize', onScroll);
+      window.removeEventListener('resize', onResize);
     };
-  }, []);
+  }, [updateIndicator]);
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-[#FFFFFF]/95 py-4 backdrop-blur-md shadow-[0_1px_0_rgba(46,32,28,0.06)]">
@@ -96,10 +135,10 @@ export function Navbar({ onOpenEnquiry }: NavbarProps) {
           </a>
         </div>
 
-        {/* Center: 5 Navigation Links with Minimal Luxury ScrollSpy */}
+        {/* Center: 5 Navigation Links with Continuous Liquid Underline ScrollSpy */}
         <nav
           aria-label="Primary Navigation"
-          className="hidden items-center justify-center gap-2 lg:flex xl:gap-4"
+          className="relative hidden items-center justify-center gap-7 lg:flex xl:gap-9"
         >
           {NAV_LINKS.map((link) => {
             const isActive = activeSection === link.id;
@@ -107,23 +146,34 @@ export function Navbar({ onOpenEnquiry }: NavbarProps) {
               <a
                 key={link.href}
                 href={link.href}
+                ref={(el) => {
+                  linkRefs.current[link.id] = el;
+                }}
                 aria-current={isActive ? 'page' : undefined}
-                className={`relative whitespace-nowrap rounded-full px-4 py-1.5 text-sm transition-all duration-300 ${
+                className={`relative whitespace-nowrap py-2 text-sm transition-colors duration-300 ${
                   isActive
-                    ? 'bg-[#FAF0F2] font-medium text-[#8C525C]'
+                    ? 'font-medium text-[#8C525C]'
                     : 'font-normal text-[#6E5B55] hover:text-[#2E201C]'
                 }`}
               >
-                <span>{link.label}</span>
-                <span
-                  aria-hidden="true"
-                  className={`pointer-events-none absolute bottom-0 left-1/2 h-[1.5px] -translate-x-1/2 rounded-full bg-gradient-to-r from-[#C9A87C] via-[#8C525C] to-[#C9A87C] transition-all duration-300 ${
-                    isActive ? 'w-7 opacity-100' : 'w-0 opacity-0'
-                  }`}
-                />
+                {link.label}
               </a>
             );
           })}
+
+          {/* Single Shared Fluid Gliding Underline */}
+          <span
+            aria-hidden="true"
+            data-scrollspy-line="true"
+            className="pointer-events-none absolute bottom-0 left-0 h-[2px] rounded-full bg-gradient-to-r from-[#C9A87C] via-[#8C525C] to-[#C9A87C]"
+            style={{
+              width: `${indicator.width}px`,
+              transform: `translate3d(${indicator.left}px, 0, 0)`,
+              opacity: indicator.visible ? 1 : 0,
+              transition:
+                'transform 480ms cubic-bezier(0.22, 1, 0.36, 1), width 480ms cubic-bezier(0.22, 1, 0.36, 1), opacity 260ms ease',
+            }}
+          />
         </nav>
 
         {/* Far Right: Enquiry Button + Mobile Menu Toggle */}
@@ -159,16 +209,13 @@ export function Navbar({ onOpenEnquiry }: NavbarProps) {
                   key={link.href}
                   href={link.href}
                   onClick={() => setMobileOpen(false)}
-                  className={`flex items-center justify-between rounded-xl px-3.5 py-2 text-sm transition-colors ${
+                  className={`inline-block w-fit border-b-2 py-1.5 text-sm transition-colors ${
                     isActive
-                      ? 'bg-[#FAF0F2] font-medium text-[#8C525C]'
-                      : 'font-normal text-[#6E5B55] hover:text-[#2E201C]'
+                      ? 'border-[#8C525C] font-medium text-[#8C525C]'
+                      : 'border-transparent font-normal text-[#6E5B55] hover:text-[#2E201C]'
                   }`}
                 >
-                  <span>{link.label}</span>
-                  {isActive && (
-                    <span className="h-1.5 w-1.5 rounded-full bg-[#8C525C]" />
-                  )}
+                  {link.label}
                 </a>
               );
             })}
