@@ -10,7 +10,7 @@ export function OurStory() {
   return (
     <section
       id="story"
-      className="relative overflow-x-clip bg-gradient-to-b from-[#FCF9F4] via-[#FDF6F7] to-[#FAF1F3] py-24 lg:py-32"
+      className="relative overflow-x-clip bg-gradient-to-b from-[#F9ECEF] via-[#FDF7F7] to-[#FFFFFF] py-24 lg:py-32"
     >
       <div className="mx-auto grid max-w-7xl items-center gap-12 px-6 lg:grid-cols-12 lg:gap-16 lg:px-10">
         {/* Left: Relevant photo showing roasted cashews, milled cashew flour, dark chocolate, and rose cake */}

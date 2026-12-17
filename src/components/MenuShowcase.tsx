@@ -59,7 +59,7 @@ export function MenuShowcase({ onOpenEnquiry }: MenuShowcaseProps) {
   return (
     <section
       id="menu"
-      className="relative overflow-x-clip bg-gradient-to-b from-[#FFFFFF] via-[#FFFDFD] to-[#FCF7F8] py-24 lg:py-32"
+      className="relative overflow-x-clip bg-gradient-to-b from-[#FFFFFF] via-[#FCF8F6] to-[#F9ECEF] py-24 lg:py-32"
     >
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         {/* Header & Filters */}
