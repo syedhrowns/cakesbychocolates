@@ -84,7 +84,7 @@ export function OurStory() {
                       onClick={() => setActiveChocolate(item)}
                       className={`rounded-2xl px-2 py-3 text-center transition-all duration-200 ${
                         isActive
-                          ? 'bg-gradient-to-b from-[#881928] to-[#63111C] text-[#FFFFFF] shadow-sm'
+                          ? 'bg-[#881928] text-[#FFFFFF]'
                           : 'bg-[#FAF2F3] text-[#5E4642] hover:bg-[#F3E2E4] hover:text-[#261411]'
                       }`}
                     >

@@ -144,7 +144,7 @@ export function VisitUs({ onOpenEnquiry }: VisitUsProps) {
                 <button
                   type="button"
                   onClick={() => onOpenEnquiry()}
-                  className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#881928] via-[#731320] to-[#5E0E19] px-6 py-3 font-brand text-[11px] font-semibold uppercase tracking-[0.12em] text-[#FFFFFF] shadow-sm shadow-[#5E0E19]/20 transition-all hover:from-[#5E0E19] hover:to-[#261411]"
+                  className="inline-flex items-center gap-2 rounded-full bg-[#881928] px-6 py-3 font-brand text-[11px] font-semibold uppercase tracking-[0.12em] text-[#FFFFFF] transition-colors duration-200 hover:bg-[#6E121E]"
                 >
                   <MessageSquare className="h-3.5 w-3.5" />
                   <span>Send Enquiry</span>
@@ -314,11 +314,11 @@ export function VisitUs({ onOpenEnquiry }: VisitUsProps) {
               className="h-10 w-10 shrink-0 object-contain"
             />
             <div>
-              <div className="font-brand leading-none text-[#8F1626]">
-                <span className="block text-lg font-bold tracking-[0.06em]">
+              <div className="flex flex-col font-brand text-[#8F1626]">
+                <span className="block text-lg font-bold leading-[0.86] tracking-[0.06em]">
                   CAKES
                 </span>
-                <span className="mt-0.5 block text-[9px] font-medium tracking-[0.17em] text-[#7D1624]">
+                <span className="mt-[2px] block text-[9px] font-medium leading-none tracking-[0.17em] text-[#7D1624]">
                   BY CHOCOLATES
                 </span>
               </div>

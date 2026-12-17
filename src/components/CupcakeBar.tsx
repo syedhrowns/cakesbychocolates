@@ -125,7 +125,7 @@ export function CupcakeBar({ onOpenEnquiry }: CupcakeBarProps) {
                           onClick={() => setBase(opt)}
                           className={`flex items-start gap-3 rounded-2xl p-3.5 text-left transition-all ${
                             selected
-                              ? 'bg-gradient-to-br from-[#881928] to-[#63111C] text-[#FFFFFF] shadow-sm'
+                              ? 'bg-[#881928] text-[#FFFFFF]'
                               : 'bg-[#FFF9F9] text-[#261411] hover:bg-[#FAF2F3]'
                           }`}
                         >
@@ -164,7 +164,7 @@ export function CupcakeBar({ onOpenEnquiry }: CupcakeBarProps) {
                           onClick={() => setTopping(opt)}
                           className={`flex items-start gap-3 rounded-2xl p-3.5 text-left transition-all ${
                             selected
-                              ? 'bg-gradient-to-br from-[#881928] to-[#63111C] text-[#FFFFFF] shadow-sm'
+                              ? 'bg-[#881928] text-[#FFFFFF]'
                               : 'bg-[#FFF9F9] text-[#261411] hover:bg-[#FAF2F3]'
                           }`}
                         >
@@ -203,7 +203,7 @@ export function CupcakeBar({ onOpenEnquiry }: CupcakeBarProps) {
                           onClick={() => setDripping(opt)}
                           className={`flex items-start gap-3 rounded-2xl p-3.5 text-left transition-all ${
                             selected
-                              ? 'bg-gradient-to-br from-[#881928] to-[#63111C] text-[#FFFFFF] shadow-sm'
+                              ? 'bg-[#881928] text-[#FFFFFF]'
                               : 'bg-[#FFF9F9] text-[#261411] hover:bg-[#FAF2F3]'
                           }`}
                         >
@@ -235,7 +235,7 @@ export function CupcakeBar({ onOpenEnquiry }: CupcakeBarProps) {
                   <button
                     type="button"
                     onClick={handleEnquireCupcakes}
-                    className="inline-flex shrink-0 items-center justify-center gap-2.5 rounded-full bg-gradient-to-r from-[#881928] via-[#731320] to-[#5E0E19] px-7 py-3.5 font-brand text-xs font-semibold uppercase tracking-[0.12em] text-[#FFFFFF] shadow-sm shadow-[#5E0E19]/20 transition-all hover:from-[#5E0E19] hover:to-[#261411]"
+                    className="inline-flex shrink-0 items-center justify-center gap-2.5 rounded-full bg-[#881928] px-7 py-3.5 font-brand text-xs font-semibold uppercase tracking-[0.12em] text-[#FFFFFF] transition-colors duration-200 hover:bg-[#6E121E]"
                   >
                     <MessageSquare className="h-3.5 w-3.5" />
                     <span>Enquire for Cupcakes</span>

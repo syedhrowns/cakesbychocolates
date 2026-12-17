@@ -83,7 +83,7 @@ export function MenuShowcase({ onOpenEnquiry }: MenuShowcaseProps) {
                   onClick={() => setActiveCategory(category)}
                   className={`shrink-0 whitespace-nowrap rounded-full px-5 py-2 font-brand text-[11px] font-semibold uppercase tracking-[0.1em] transition-all duration-200 ${
                     active
-                      ? 'bg-gradient-to-r from-[#881928] to-[#63111C] text-[#FFFFFF] shadow-sm'
+                      ? 'bg-[#881928] text-[#FFFFFF]'
                       : 'bg-[#FAF2F3] text-[#5E4642] ring-1 ring-[#881928]/15 hover:bg-[#F3E2E4] hover:text-[#7D1624]'
                   }`}
                 >
@@ -209,7 +209,7 @@ export function MenuShowcase({ onOpenEnquiry }: MenuShowcaseProps) {
                                   } — ₹${displayPrice}`
                                 )
                               }
-                              className="rounded-full bg-[#FAF2F3] px-5 py-2 font-brand text-[11px] font-semibold uppercase tracking-[0.1em] text-[#7D1624] ring-1 ring-[#881928]/15 transition-all hover:bg-gradient-to-r hover:from-[#881928] hover:to-[#63111C] hover:text-[#FFFFFF]"
+                              className="rounded-full bg-[#FAF2F3] px-5 py-2 font-brand text-[11px] font-semibold uppercase tracking-[0.1em] text-[#7D1624] ring-1 ring-[#881928]/15 transition-colors hover:bg-[#881928] hover:text-[#FFFFFF]"
                             >
                               Enquire in Store
                             </button>

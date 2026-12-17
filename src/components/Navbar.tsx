@@ -266,11 +266,11 @@ export function Navbar({ onOpenEnquiry }: NavbarProps) {
               alt="Cakes by Chocolates emblem"
               className="h-9 w-9 shrink-0 object-contain transition-transform duration-200 group-hover:scale-105 sm:h-10 sm:w-10"
             />
-            <div className="min-w-0 font-brand leading-none text-[#8F1626]">
-              <span className="block truncate text-[17px] font-bold tracking-[0.06em] sm:text-[20px]">
+            <div className="flex min-w-0 flex-col font-brand text-[#8F1626]">
+              <span className="block truncate text-[17px] font-bold leading-[0.86] tracking-[0.06em] sm:text-[20px]">
                 CAKES
               </span>
-              <span className="mt-1 block truncate text-[8.5px] font-medium tracking-[0.16em] text-[#7D1624] sm:text-[9.5px] sm:tracking-[0.18em]">
+              <span className="mt-[2px] block truncate text-[8.5px] font-medium leading-none tracking-[0.16em] text-[#7D1624] sm:text-[9.5px] sm:tracking-[0.18em]">
                 BY CHOCOLATES
               </span>
             </div>
@@ -317,7 +317,7 @@ export function Navbar({ onOpenEnquiry }: NavbarProps) {
           <button
             type="button"
             onClick={() => onOpenEnquiry()}
-            className="inline-flex shrink-0 items-center gap-2 rounded-full bg-gradient-to-r from-[#881928] via-[#731320] to-[#5E0E19] px-5 py-2.5 font-brand text-[11px] font-semibold uppercase tracking-[0.12em] text-[#FFFFFF] shadow-sm shadow-[#5E0E19]/20 transition-all duration-200 hover:from-[#5E0E19] hover:to-[#261411]"
+            className="inline-flex shrink-0 items-center gap-2 rounded-full bg-[#881928] px-5 py-2.5 font-brand text-[11px] font-semibold uppercase tracking-[0.12em] text-[#FFFFFF] transition-colors duration-200 hover:bg-[#6E121E]"
           >
             <MessageSquare className="h-3.5 w-3.5" />
             <span>Enquiry</span>

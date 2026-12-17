@@ -73,11 +73,11 @@ export function BakeryLeafletMap() {
         className: 'bakery-map-tiles',
       }).addTo(map);
 
-      // Single Branded WebP Logo Pin for Cakes by Chocolates
+      // Single Locked Branded WebP Logo Pin for Cakes by Chocolates
       const iconHtml = `
         <div class="bakery-pin-pulse relative flex items-center justify-center">
-          <div class="w-11 h-11 rounded-full overflow-hidden border-2 border-[#FFFFFF] shadow-lg bg-[#881928]">
-            <img src="${BUSINESS_INFO.logo}" alt="${BUSINESS_INFO.name}" class="w-full h-full object-cover" />
+          <div class="flex h-11 w-11 items-center justify-center rounded-full bg-[#FFFFFF] p-1.5 shadow-lg ring-2 ring-[#881928]">
+            <img src="${BUSINESS_INFO.mark}" alt="${BUSINESS_INFO.name}" class="h-full w-full object-contain" />
           </div>
         </div>
       `;

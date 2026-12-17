@@ -214,7 +214,7 @@ export function EnquiryModal({
                   href={buildWhatsAppHref()}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex w-full items-center justify-center gap-2.5 rounded-full bg-gradient-to-r from-[#881928] via-[#731320] to-[#5E0E19] py-3.5 font-brand text-[11px] font-semibold uppercase tracking-[0.12em] text-[#FFFFFF] transition-all hover:from-[#5E0E19] hover:to-[#261411]"
+                  className="inline-flex w-full items-center justify-center gap-2.5 rounded-full bg-[#881928] py-3.5 font-brand text-[11px] font-semibold uppercase tracking-[0.12em] text-[#FFFFFF] transition-colors duration-200 hover:bg-[#6E121E]"
                 >
                   <MessageCircle className="h-4 w-4" />
                   <span>Send on WhatsApp ({BUSINESS_INFO.phoneDisplay})</span>
@@ -392,7 +392,7 @@ export function EnquiryModal({
               <div className="flex flex-col gap-2.5 pt-2 sm:flex-row">
                 <button
                   type="submit"
-                  className="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#881928] via-[#731320] to-[#5E0E19] px-6 py-3.5 font-brand text-[11px] font-semibold uppercase tracking-[0.12em] text-[#FFFFFF] shadow-sm shadow-[#5E0E19]/20 transition-all hover:from-[#5E0E19] hover:to-[#261411]"
+                  className="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-[#881928] px-6 py-3.5 font-brand text-[11px] font-semibold uppercase tracking-[0.12em] text-[#FFFFFF] transition-colors duration-200 hover:bg-[#6E121E]"
                 >
                   <span>Prepare Enquiry</span>
                 </button>

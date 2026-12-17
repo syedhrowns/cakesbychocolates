@@ -73,7 +73,7 @@ export function HeroSection({ onOpenEnquiry }: HeroSectionProps) {
           <div className="mt-8 flex flex-wrap items-center gap-4">
             <a
               href="#menu"
-              className="group inline-flex items-center gap-2.5 rounded-full bg-gradient-to-r from-[#881928] via-[#731320] to-[#5E0E19] px-7 py-3.5 font-brand text-xs font-semibold uppercase tracking-[0.12em] text-[#FFFFFF] shadow-sm shadow-[#5E0E19]/20 transition-all duration-200 hover:from-[#5E0E19] hover:to-[#261411]"
+              className="group inline-flex items-center gap-2.5 rounded-full bg-[#881928] px-7 py-3.5 font-brand text-xs font-semibold uppercase tracking-[0.12em] text-[#FFFFFF] transition-colors duration-200 hover:bg-[#6E121E]"
             >
               <span>View Menu</span>
               <ArrowDownRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:translate-y-0.5" />
