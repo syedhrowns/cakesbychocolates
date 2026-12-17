@@ -19,8 +19,8 @@ interface VisitUsProps {
 export function VisitUs({ onOpenEnquiry }: VisitUsProps) {
   return (
     <>
-      {/* Press & Guest Reviews — Mild Champagne-to-Blush Gradient */}
-      <section className="relative overflow-x-clip bg-gradient-to-r from-[#F7F3EC] via-[#F9F2F0] to-[#F6EFF0] py-20 lg:py-24">
+      {/* Press & Guest Reviews — Seamless Champagne-to-White Vertical Flow */}
+      <section className="relative overflow-x-clip bg-gradient-to-b from-[#F7F3EC] via-[#F9F2F0] to-[#FFFFFF] py-20 lg:py-24">
         <div className="mx-auto max-w-5xl px-6 text-center lg:px-10">
           <ScrollReveal>
             <Quote className="mx-auto h-7 w-7 text-[#9C616B]/75" />
@@ -52,7 +52,7 @@ export function VisitUs({ onOpenEnquiry }: VisitUsProps) {
       {/* Visit & Store Info */}
       <section
         id="visit"
-        className="relative overflow-x-clip bg-gradient-to-b from-[#FFFFFF] via-[#FCF9F7] to-[#FAF2F4] py-24 lg:py-32"
+        className="relative overflow-x-clip bg-gradient-to-b from-[#FFFFFF] via-[#FCF9F7] to-[#FAF0F2] py-24 lg:py-32"
       >
         <div className="mx-auto grid max-w-7xl gap-12 px-6 lg:grid-cols-12 lg:px-10">
           <div className="lg:col-span-6">
@@ -216,8 +216,8 @@ export function VisitUs({ onOpenEnquiry }: VisitUsProps) {
         </div>
       </section>
 
-      {/* Mild Rose-Champagne Footer Gradient */}
-      <footer className="bg-gradient-to-r from-[#FAF0F2] via-[#F8EDF0] to-[#F5ECEA] py-12">
+      {/* Mild Rose-Blush Footer */}
+      <footer className="bg-gradient-to-b from-[#FAF0F2] to-[#F5E7EA] py-12">
         <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-6 px-6 sm:flex-row sm:items-center lg:px-10">
           <div>
             <p className="font-serif text-2xl font-medium text-[#2E201C]">

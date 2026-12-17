@@ -10,7 +10,7 @@ export function SignatureCakes({ onOpenEnquiry }: SignatureCakesProps) {
   return (
     <section
       id="signatures"
-      className="relative overflow-x-clip bg-gradient-to-b from-[#FFFFFF] via-[#FCF9F6] to-[#FAF2F3] py-24 lg:py-32"
+      className="relative overflow-x-clip bg-gradient-to-b from-[#FFFFFF] via-[#FCF9F6] to-[#F7F3EC] py-24 lg:py-32"
     >
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">

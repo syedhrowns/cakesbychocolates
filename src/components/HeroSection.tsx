@@ -44,7 +44,7 @@ export function HeroSection({ onOpenEnquiry }: HeroSectionProps) {
   return (
     <section
       id="top"
-      className="relative flex min-h-screen items-center overflow-x-clip bg-gradient-to-br from-[#FFFFFF] via-[#FCF8F6] to-[#F9ECEF] pt-24 pb-16 lg:pt-24 lg:pb-16"
+      className="relative flex min-h-screen items-center overflow-x-clip bg-gradient-to-b from-[#FFFFFF] via-[#FCF8F6] to-[#F9ECEF] pt-24 pb-16 lg:pt-24 lg:pb-16"
     >
       <div className="mx-auto grid w-full max-w-7xl items-center gap-12 px-6 lg:grid-cols-12 lg:gap-14 lg:px-10">
         {/* Left Copy */}

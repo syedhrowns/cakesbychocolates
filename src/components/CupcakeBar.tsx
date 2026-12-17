@@ -21,7 +21,7 @@ export function CupcakeBar({ onOpenEnquiry }: CupcakeBarProps) {
   return (
     <section
       id="cupcakes"
-      className="relative overflow-x-clip bg-gradient-to-br from-[#FDF6F8] via-[#FAF0F2] to-[#F6ECEA] py-24 lg:py-32"
+      className="relative overflow-x-clip bg-gradient-to-b from-[#F9ECEF] via-[#FAF0F2] to-[#FFFFFF] py-24 lg:py-32"
     >
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         <div className="mb-12 max-w-2xl">
