@@ -30,8 +30,8 @@ const ENQUIRY_OPTIONS = [
     subtitle: '35% – 55% chocolate bakes & warm lava cakes',
   },
   {
-    label: 'Visit / Walk-In Tasting',
-    subtitle: 'Plan a visit to our Siddhapudur bakery counter',
+    label: 'Visit / Own Delivery Enquiry',
+    subtitle: 'Siddhapudur counter visit or direct local delivery',
   },
 ];
 
@@ -65,7 +65,7 @@ export function EnquiryModal({
           lower.includes('tres leches')
         ) {
           setTopic(ENQUIRY_OPTIONS[2].label);
-        } else if (lower.includes('visit')) {
+        } else if (lower.includes('visit') || lower.includes('delivery')) {
           setTopic(ENQUIRY_OPTIONS[3].label);
         } else {
           setTopic(ENQUIRY_OPTIONS[0].label);
@@ -120,7 +120,7 @@ export function EnquiryModal({
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4">
       <div
-        className="fixed inset-0 bg-[#2E201C]/40 backdrop-blur-sm"
+        className="fixed inset-0 bg-[#261411]/45 backdrop-blur-sm"
         onClick={onClose}
       />
 
@@ -128,22 +128,22 @@ export function EnquiryModal({
         role="dialog"
         aria-modal="true"
         aria-label="Bakery Enquiry"
-        className="relative z-10 w-full max-w-xl overflow-hidden rounded-3xl bg-[#FFFFFF] text-[#2E201C] shadow-2xl"
+        className="relative z-10 w-full max-w-xl overflow-hidden rounded-3xl bg-[#FFFFFF] text-[#261411] shadow-2xl"
       >
         {/* Header */}
-        <div className="flex items-center justify-between bg-[#FCF9F4] px-6 py-5 sm:px-8">
+        <div className="flex items-center justify-between bg-[#FFF9F9] px-6 py-5 sm:px-8">
           <div>
-            <p className="text-xs font-medium text-[#8C525C]">
-              In-Store &amp; Cake Enquiries
+            <p className="text-xs font-medium text-[#A41628]">
+              In-Store, Own Delivery &amp; Cake Enquiries
             </p>
-            <h3 className="mt-1 font-serif text-3xl font-normal text-[#2E201C]">
+            <h3 className="mt-1 font-serif text-3xl font-normal text-[#261411]">
               Bakery Enquiry
             </h3>
           </div>
           <button
             type="button"
             onClick={onClose}
-            className="rounded-full bg-white p-2.5 text-[#6E5B55] shadow-sm transition-colors hover:text-[#2E201C]"
+            className="rounded-full bg-white p-2.5 text-[#5E4642] shadow-sm ring-1 ring-[#261411]/10 transition-colors hover:text-[#261411]"
             aria-label="Close enquiry dialog"
           >
             <X className="h-4 w-4" />
@@ -156,51 +156,51 @@ export function EnquiryModal({
               <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-emerald-50 text-emerald-700">
                 <CheckCircle2 className="h-7 w-7" />
               </div>
-              <h4 className="mt-4 font-serif text-3xl text-[#2E201C]">
+              <h4 className="mt-4 font-serif text-3xl text-[#261411]">
                 Enquiry Ready to Send
               </h4>
-              <p className="mx-auto mt-2 max-w-sm text-sm font-light leading-relaxed text-[#6E5B55]">
+              <p className="mx-auto mt-2 max-w-sm text-sm font-light leading-relaxed text-[#5E4642]">
                 Send your enquiry directly to our Siddhapudur bakery team on
                 WhatsApp or call us to confirm availability.
               </p>
 
               {/* Customized Enquiry Summary Table */}
-              <div className="mt-6 overflow-hidden rounded-2xl bg-[#FCF9F4] text-left ring-1 ring-[#C9A87C]/25">
+              <div className="mt-6 overflow-hidden rounded-2xl bg-[#FFF9F9] text-left ring-1 ring-[#A41628]/20">
                 <table className="w-full border-collapse text-xs">
                   <thead>
-                    <tr className="bg-[#FAF0F2] text-[#8C525C]">
+                    <tr className="bg-[#FCEFF1] text-[#A41628]">
                       <th className="px-4 py-2.5 font-medium" colSpan={2}>
                         Enquiry Summary
                       </th>
                     </tr>
                   </thead>
-                  <tbody className="divide-y divide-[#2E201C]/10">
+                  <tbody className="divide-y divide-[#261411]/10">
                     <tr>
-                      <td className="px-4 py-2.5 text-[#6E5B55]">Enquiry For</td>
-                      <td className="px-4 py-2.5 font-medium text-[#2E201C]">
+                      <td className="px-4 py-2.5 text-[#5E4642]">Enquiry For</td>
+                      <td className="px-4 py-2.5 font-medium text-[#261411]">
                         {topic}
                       </td>
                     </tr>
                     <tr>
-                      <td className="px-4 py-2.5 text-[#6E5B55]">Guest</td>
-                      <td className="px-4 py-2.5 font-medium text-[#2E201C]">
+                      <td className="px-4 py-2.5 text-[#5E4642]">Guest</td>
+                      <td className="px-4 py-2.5 font-medium text-[#261411]">
                         {name} · <span className="tabular-nums">{phone}</span>
                       </td>
                     </tr>
                     {visitDate.trim() && (
                       <tr>
-                        <td className="px-4 py-2.5 text-[#6E5B55]">
+                        <td className="px-4 py-2.5 text-[#5E4642]">
                           Visit / Date
                         </td>
-                        <td className="px-4 py-2.5 font-medium text-[#2E201C]">
+                        <td className="px-4 py-2.5 font-medium text-[#261411]">
                           {visitDate}
                         </td>
                       </tr>
                     )}
                     {notes.trim() && (
                       <tr>
-                        <td className="px-4 py-2.5 text-[#6E5B55]">Details</td>
-                        <td className="px-4 py-2.5 font-medium text-[#2E201C]">
+                        <td className="px-4 py-2.5 text-[#5E4642]">Details</td>
+                        <td className="px-4 py-2.5 font-medium text-[#261411]">
                           {notes}
                         </td>
                       </tr>
@@ -214,14 +214,14 @@ export function EnquiryModal({
                   href={buildWhatsAppHref()}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex w-full items-center justify-center gap-2.5 rounded-full bg-[#8C525C] py-3.5 text-xs font-medium text-[#FFFFFF] transition-colors hover:bg-[#2E201C]"
+                  className="inline-flex w-full items-center justify-center gap-2.5 rounded-full bg-gradient-to-r from-[#C81B32] via-[#A61527] to-[#87101F] py-3.5 text-xs font-medium text-[#FFFFFF] transition-all hover:from-[#261411] hover:to-[#3E231D]"
                 >
                   <MessageCircle className="h-4 w-4" />
                   <span>Send on WhatsApp ({BUSINESS_INFO.phoneDisplay})</span>
                 </a>
                 <a
                   href={BUSINESS_INFO.phoneHref}
-                  className="inline-flex w-full items-center justify-center gap-2.5 rounded-full bg-[#FAF0F2] py-3.5 text-xs font-medium text-[#8C525C] transition-colors hover:bg-[#F2E0E4]"
+                  className="inline-flex w-full items-center justify-center gap-2.5 rounded-full bg-[#FCEFF1] py-3.5 text-xs font-medium text-[#A41628] transition-colors hover:bg-[#F7DCE0]"
                 >
                   <Phone className="h-4 w-4" />
                   <span>Call Bakery Directly</span>
@@ -231,37 +231,37 @@ export function EnquiryModal({
           ) : (
             <form onSubmit={handleSubmit} className="space-y-4">
               {/* Customized Store Details Table */}
-              <div className="overflow-hidden rounded-2xl bg-[#FCF9F4] ring-1 ring-[#C9A87C]/25">
+              <div className="overflow-hidden rounded-2xl bg-[#FFF9F9] ring-1 ring-[#A41628]/15">
                 <table className="w-full border-collapse text-xs">
                   <thead>
-                    <tr className="bg-[#FAF0F2] text-left text-[#8C525C]">
+                    <tr className="bg-[#FCEFF1] text-left text-[#A41628]">
                       <th className="px-4 py-2.5 font-medium">
                         Store Counter
                       </th>
                       <th className="px-4 py-2.5 text-right font-medium">
-                        Walk-In Bakery
+                        Walk-In &amp; Own Delivery
                       </th>
                     </tr>
                   </thead>
-                  <tbody className="divide-y divide-[#2E201C]/10 text-[#6E5B55]">
+                  <tbody className="divide-y divide-[#261411]/10 text-[#5E4642]">
                     <tr>
                       <td className="px-4 py-2.5">Location</td>
-                      <td className="px-4 py-2.5 text-right font-medium text-[#2E201C]">
+                      <td className="px-4 py-2.5 text-right font-medium text-[#261411]">
                         <span className="inline-flex items-center gap-1">
-                          <MapPin className="h-3 w-3 text-[#8C525C]" />
+                          <MapPin className="h-3 w-3 text-[#B51A2E]" />
                           797, VKK Menon Rd, Siddhapudur
                         </span>
                       </td>
                     </tr>
                     <tr>
                       <td className="px-4 py-2.5">Hours</td>
-                      <td className="px-4 py-2.5 text-right font-medium tabular-nums text-[#2E201C]">
+                      <td className="px-4 py-2.5 text-right font-medium tabular-nums text-[#261411]">
                         Daily · 9:00 AM – 11:00 PM
                       </td>
                     </tr>
                     <tr>
                       <td className="px-4 py-2.5">Direct Line</td>
-                      <td className="px-4 py-2.5 text-right font-medium tabular-nums text-[#8C525C]">
+                      <td className="px-4 py-2.5 text-right font-medium tabular-nums text-[#A41628]">
                         {BUSINESS_INFO.phoneDisplay}
                       </td>
                     </tr>
@@ -271,7 +271,7 @@ export function EnquiryModal({
 
               <div className="grid gap-4 sm:grid-cols-2">
                 <div>
-                  <label className="block text-xs font-medium text-[#6E5B55]">
+                  <label className="block text-xs font-medium text-[#5E4642]">
                     Your Name
                   </label>
                   <input
@@ -280,11 +280,11 @@ export function EnquiryModal({
                     value={name}
                     onChange={(e) => setName(e.target.value)}
                     placeholder="e.g., Ananya"
-                    className="mt-1.5 w-full rounded-xl bg-[#FCF9F4] px-3.5 py-2.5 text-sm text-[#2E201C] ring-1 ring-[#2E201C]/10 placeholder:text-[#9E8B85] focus:outline-none focus:ring-2 focus:ring-[#8C525C]"
+                    className="mt-1.5 w-full rounded-xl bg-[#FFF9F9] px-3.5 py-2.5 text-sm text-[#261411] ring-1 ring-[#261411]/10 placeholder:text-[#9A8580] focus:outline-none focus:ring-2 focus:ring-[#B51A2E]"
                   />
                 </div>
                 <div>
-                  <label className="block text-xs font-medium text-[#6E5B55]">
+                  <label className="block text-xs font-medium text-[#5E4642]">
                     Phone Number
                   </label>
                   <input
@@ -293,15 +293,15 @@ export function EnquiryModal({
                     value={phone}
                     onChange={(e) => setPhone(e.target.value)}
                     placeholder="+91 98..."
-                    className="mt-1.5 w-full rounded-xl bg-[#FCF9F4] px-3.5 py-2.5 text-sm text-[#2E201C] ring-1 ring-[#2E201C]/10 placeholder:text-[#9E8B85] focus:outline-none focus:ring-2 focus:ring-[#8C525C]"
+                    className="mt-1.5 w-full rounded-xl bg-[#FFF9F9] px-3.5 py-2.5 text-sm text-[#261411] ring-1 ring-[#261411]/10 placeholder:text-[#9A8580] focus:outline-none focus:ring-2 focus:ring-[#B51A2E]"
                   />
                 </div>
               </div>
 
               <div className="grid gap-4 sm:grid-cols-2">
-                {/* Custom Styled Dropdown (Replaces native <select>) */}
+                {/* Custom Styled Dropdown */}
                 <div ref={dropdownRef} className="relative">
-                  <label className="block text-xs font-medium text-[#6E5B55]">
+                  <label className="block text-xs font-medium text-[#5E4642]">
                     Enquiry For
                   </label>
                   <button
@@ -309,11 +309,11 @@ export function EnquiryModal({
                     aria-haspopup="listbox"
                     aria-expanded={topicOpen}
                     onClick={() => setTopicOpen((prev) => !prev)}
-                    className="mt-1.5 flex w-full items-center justify-between gap-2 rounded-xl bg-[#FCF9F4] px-3.5 py-2.5 text-left text-sm text-[#2E201C] ring-1 ring-[#2E201C]/10 transition-colors hover:bg-[#FAF0F2] focus:outline-none focus:ring-2 focus:ring-[#8C525C]"
+                    className="mt-1.5 flex w-full items-center justify-between gap-2 rounded-xl bg-[#FFF9F9] px-3.5 py-2.5 text-left text-sm text-[#261411] ring-1 ring-[#261411]/10 transition-colors hover:bg-[#FCEFF1] focus:outline-none focus:ring-2 focus:ring-[#B51A2E]"
                   >
                     <span className="truncate font-medium">{topic}</span>
                     <ChevronDown
-                      className={`h-4 w-4 shrink-0 text-[#8C525C] transition-transform duration-200 ${
+                      className={`h-4 w-4 shrink-0 text-[#B51A2E] transition-transform duration-200 ${
                         topicOpen ? 'rotate-180' : ''
                       }`}
                     />
@@ -323,7 +323,7 @@ export function EnquiryModal({
                     <ul
                       role="listbox"
                       aria-label="Enquiry For Options"
-                      className="absolute left-0 right-0 z-30 mt-2 overflow-hidden rounded-2xl bg-[#FFFFFF] p-1.5 shadow-xl ring-1 ring-[#2E201C]/10"
+                      className="absolute left-0 right-0 z-30 mt-2 overflow-hidden rounded-2xl bg-[#FFFFFF] p-1.5 shadow-xl ring-1 ring-[#261411]/10"
                     >
                       {ENQUIRY_OPTIONS.map((option) => {
                         const isSelected = option.label === topic;
@@ -339,20 +339,20 @@ export function EnquiryModal({
                               }}
                               className={`flex w-full items-start justify-between gap-2 rounded-xl px-3 py-2.5 text-left transition-colors ${
                                 isSelected
-                                  ? 'bg-[#FAF0F2] text-[#8C525C]'
-                                  : 'text-[#2E201C] hover:bg-[#FCF9F4]'
+                                  ? 'bg-[#FCEFF1] text-[#A41628]'
+                                  : 'text-[#261411] hover:bg-[#FFF9F9]'
                               }`}
                             >
                               <div>
                                 <p className="text-xs font-medium">
                                   {option.label}
                                 </p>
-                                <p className="mt-0.5 text-[11px] text-[#6E5B55]">
+                                <p className="mt-0.5 text-[11px] text-[#5E4642]">
                                   {option.subtitle}
                                 </p>
                               </div>
                               {isSelected && (
-                                <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#8C525C]" />
+                                <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#B51A2E]" />
                               )}
                             </button>
                           </li>
@@ -363,7 +363,7 @@ export function EnquiryModal({
                 </div>
 
                 <div>
-                  <label className="block text-xs font-medium text-[#6E5B55]">
+                  <label className="block text-xs font-medium text-[#5E4642]">
                     Preferred Visit / Event Date
                   </label>
                   <input
@@ -371,13 +371,13 @@ export function EnquiryModal({
                     value={visitDate}
                     onChange={(e) => setVisitDate(e.target.value)}
                     placeholder="e.g., Saturday 6 PM"
-                    className="mt-1.5 w-full rounded-xl bg-[#FCF9F4] px-3.5 py-2.5 text-sm text-[#2E201C] ring-1 ring-[#2E201C]/10 placeholder:text-[#9E8B85] focus:outline-none focus:ring-2 focus:ring-[#8C525C]"
+                    className="mt-1.5 w-full rounded-xl bg-[#FFF9F9] px-3.5 py-2.5 text-sm text-[#261411] ring-1 ring-[#261411]/10 placeholder:text-[#9A8580] focus:outline-none focus:ring-2 focus:ring-[#B51A2E]"
                   />
                 </div>
               </div>
 
               <div>
-                <label className="block text-xs font-medium text-[#6E5B55]">
+                <label className="block text-xs font-medium text-[#5E4642]">
                   Flavor, Weight or Message
                 </label>
                 <textarea
@@ -385,20 +385,20 @@ export function EnquiryModal({
                   value={notes}
                   onChange={(e) => setNotes(e.target.value)}
                   placeholder="Tell us what cake, brownies, cupcakes, or flavor you'd like to enquire about..."
-                  className="mt-1.5 w-full rounded-xl bg-[#FCF9F4] px-3.5 py-2.5 text-sm text-[#2E201C] ring-1 ring-[#2E201C]/10 placeholder:text-[#9E8B85] focus:outline-none focus:ring-2 focus:ring-[#8C525C]"
+                  className="mt-1.5 w-full rounded-xl bg-[#FFF9F9] px-3.5 py-2.5 text-sm text-[#261411] ring-1 ring-[#261411]/10 placeholder:text-[#9A8580] focus:outline-none focus:ring-2 focus:ring-[#B51A2E]"
                 />
               </div>
 
               <div className="flex flex-col gap-2.5 pt-2 sm:flex-row">
                 <button
                   type="submit"
-                  className="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-[#8C525C] px-6 py-3.5 text-xs font-medium text-[#FFFFFF] transition-colors hover:bg-[#2E201C]"
+                  className="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#C81B32] via-[#A61527] to-[#87101F] px-6 py-3.5 text-xs font-medium text-[#FFFFFF] transition-all hover:from-[#261411] hover:to-[#3E231D]"
                 >
                   <span>Prepare Enquiry</span>
                 </button>
                 <a
                   href={BUSINESS_INFO.phoneHref}
-                  className="inline-flex items-center justify-center gap-2 rounded-full bg-[#FAF0F2] px-5 py-3.5 text-xs font-medium text-[#8C525C] transition-colors hover:bg-[#F2E0E4]"
+                  className="inline-flex items-center justify-center gap-2 rounded-full bg-[#FCEFF1] px-5 py-3.5 text-xs font-medium text-[#A41628] transition-colors hover:bg-[#F7DCE0]"
                 >
                   <Phone className="h-3.5 w-3.5" />
                   <span>Call Now</span>

@@ -56,7 +56,9 @@ export const HERO_GALLERY = [
 
 export const BUSINESS_INFO = {
   name: 'Cakes by Chocolates',
-  tagline: 'Rich Chocolate. Honest Ingredients.',
+  logo: '/images/brand-logo.webp',
+  tagline: 'Chocolate-first Cakes & Desserts.',
+  subTagline: "World's 1st Creamy Cashew Flour Cakes, Brownies & Macaroons",
   shortAddress: '797, VKK Menon Rd, Siddhapudur, Coimbatore 641044',
   fullAddress:
     "797, Tanny's B Enclave, VKK Menon Rd, Siddhapudur, New Siddhapudur, Coimbatore, Tamil Nadu 641044",
@@ -67,13 +69,17 @@ export const BUSINESS_INFO = {
   email: 'cakesbychocolates@gmail.com',
   instagramHandle: '@cakesbychocolates',
   instagramUrl: 'https://www.instagram.com/cakesbychocolates/',
-  facebookUrl: 'https://www.facebook.com/cakesbychocolates/',
+  facebookUrl: 'https://www.facebook.com/cakesbychocolates',
+  swiggyUrl:
+    'https://www.swiggy.com/city/coimbatore/cakes-by-chocolates-eb-colony-saravanampatty-rest611039',
+  zomatoUrl:
+    'https://www.zomato.com/coimbatore/cakes-by-chocolates-gandhipuram',
   mapsUrl:
     'https://www.google.com/maps/search/?api=1&query=Cakes+by+Chocolates+797+VKK+Menon+Rd+Siddhapudur+Coimbatore+641044',
   coordinates: [11.0187, 76.9735] as [number, number],
   hours: {
     store: 'Open Daily · 9:00 AM – 11:00 PM',
-    note: 'Walk-in bakery & custom celebration cake consultations',
+    note: 'Walk-in bakery · Own delivery, Swiggy & Zomato',
   },
   founders: {
     chef: 'Adhiban Shankar',
@@ -265,7 +271,7 @@ export const CUPCAKE_CONFIG = {
       id: 'red-velvet',
       label: 'Red Velvet',
       detail: 'Soft velvet cocoa sponge',
-      swatch: '#9B3039',
+      swatch: '#B51A2E',
     },
   ],
   toppings: [
@@ -299,7 +305,7 @@ export const CUPCAKE_CONFIG = {
       id: 'rose-ganache',
       label: 'Rose Ganache',
       detail: 'Fragrant blush rose white chocolate',
-      swatch: '#C98386',
+      swatch: '#DA1E37',
     },
     {
       id: 'hazelnut-paste',
@@ -332,8 +338,8 @@ export const SIGNATURE_CAKES: SignatureCake[] = [
     title: 'Swiss Choco Truffle',
     subtitle: 'Made Without Heavy Fondant',
     description:
-      'Soft chocolate sponge layered with smooth, rich Swiss chocolate truffle cream—finished cleanly with fresh macarons instead of heavy sugar icing.',
-    ingredients: 'Dark Chocolate Cream · Soft Cocoa Sponge · Fresh Macarons',
+      'Soft chocolate sponge layered with smooth, rich Swiss chocolate truffle cream—finished cleanly with fresh macaroons instead of heavy sugar icing.',
+    ingredients: 'Dark Chocolate Cream · Soft Cocoa Sponge · Fresh Macaroons',
     image: '/images/swiss-truffle-cake.jpg',
     badge: 'Bestseller',
   },

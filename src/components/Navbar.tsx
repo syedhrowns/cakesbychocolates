@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Menu, MessageSquare, X } from 'lucide-react';
+import { BUSINESS_INFO } from '../data/patisserieData';
 
 interface NavbarProps {
   onOpenEnquiry: (subject?: string) => void;
@@ -82,7 +83,6 @@ export function Navbar({ onOpenEnquiry }: NavbarProps) {
       const triggerY = scrollY + 150;
       const firstTop = sectionRects[0]?.top ?? 600;
 
-      // In Hero before Our Story: fade wave softly off to the left of Our Story
       if (triggerY < firstTop - 160) {
         const storyBox = boxes['story'];
         targetRef.current = {
@@ -94,7 +94,6 @@ export function Navbar({ onOpenEnquiry }: NavbarProps) {
         return;
       }
 
-      // Near bottom of page -> Visit Us
       if (scrollY + winHeight >= docHeight - 60) {
         const visitBox = boxes['visit'];
         if (visitBox) {
@@ -108,7 +107,6 @@ export function Navbar({ onOpenEnquiry }: NavbarProps) {
         return;
       }
 
-      // Smoothly plateau inside each section and glide continuously across the transition band into the next
       let continuousIdx = 0;
       let discreteId = NAV_LINKS[0].id;
 
@@ -132,7 +130,7 @@ export function Navbar({ onOpenEnquiry }: NavbarProps) {
             discreteId = curr.id;
           } else {
             const rawT = (triggerY - transitionStart) / transitionZone;
-            const easedT = rawT * rawT * (3 - 2 * rawT); // smoothstep
+            const easedT = rawT * rawT * (3 - 2 * rawT);
             continuousIdx = i + easedT;
             discreteId = rawT < 0.5 ? curr.id : next.id;
           }
@@ -153,7 +151,6 @@ export function Navbar({ onOpenEnquiry }: NavbarProps) {
         const interpHalf =
           (lowerBox.width + (upperBox.width - lowerBox.width) * frac) * 0.78;
 
-        // Smooth fade-in as user leaves Hero into Our Story
         const entryOpacity =
           triggerY < firstTop
             ? Math.max(0, Math.min(1, (triggerY - (firstTop - 160)) / 160))
@@ -232,7 +229,7 @@ export function Navbar({ onOpenEnquiry }: NavbarProps) {
   const buildNavTextGradient = () => {
     const { x, halfWidth, opacity } = waveState;
     if (opacity <= 0.01) {
-      return 'linear-gradient(90deg, #7D6B65 0%, #7D6B65 100%)';
+      return 'linear-gradient(90deg, #7A635F 0%, #7A635F 100%)';
     }
 
     const leftEdge = Math.round(x - halfWidth);
@@ -240,45 +237,47 @@ export function Navbar({ onOpenEnquiry }: NavbarProps) {
     const rightCore = Math.round(x + halfWidth * 0.48);
     const rightEdge = Math.round(x + halfWidth);
 
-    // Blend smoothly between muted taupe (#7D6B65) and rich damask rose (#9A3850)
-    const rPeak = Math.round(125 + (154 - 125) * opacity);
-    const gPeak = Math.round(107 + (56 - 107) * opacity);
-    const bPeak = Math.round(101 + (80 - 101) * opacity);
+    // Blend smoothly between muted cocoa (#7A635F) and silky scarlet dark red (#B51A2E)
+    const rPeak = Math.round(122 + (181 - 122) * opacity);
+    const gPeak = Math.round(99 + (26 - 99) * opacity);
+    const bPeak = Math.round(95 + (46 - 95) * opacity);
     const peakColor = `rgb(${rPeak}, ${gPeak}, ${bPeak})`;
 
-    const rMid = Math.round(125 + (176 - 125) * opacity);
-    const gMid = Math.round(107 + (86 - 107) * opacity);
-    const bMid = Math.round(101 + (106 - 101) * opacity);
+    const rMid = Math.round(122 + (206 - 122) * opacity);
+    const gMid = Math.round(99 + (48 - 99) * opacity);
+    const bMid = Math.round(95 + (68 - 95) * opacity);
     const midColor = `rgb(${rMid}, ${gMid}, ${bMid})`;
 
-    return `linear-gradient(90deg, #7D6B65 ${leftEdge}px, ${midColor} ${leftCore}px, ${peakColor} ${Math.round(
+    return `linear-gradient(90deg, #7A635F ${leftEdge}px, ${midColor} ${leftCore}px, ${peakColor} ${Math.round(
       x
-    )}px, ${midColor} ${rightCore}px, #7D6B65 ${rightEdge}px)`;
+    )}px, ${midColor} ${rightCore}px, #7A635F ${rightEdge}px)`;
   };
 
   const sharedGradient = buildNavTextGradient();
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-[#FFFFFF]/95 py-4 backdrop-blur-md shadow-[0_1px_0_rgba(46,32,28,0.06)]">
+    <header className="fixed top-0 left-0 right-0 z-50 bg-[#FFFFFF]/95 py-4 backdrop-blur-md shadow-[0_1px_0_rgba(38,20,17,0.06)]">
       <div className="flex w-full items-center justify-between gap-4 px-5 sm:px-8 lg:grid lg:grid-cols-[1fr_auto_1fr] lg:px-12">
-        {/* Far Left: Brand Name */}
+        {/* Far Left: Brand Logo (Enhanced WebP) & Name */}
         <div className="flex min-w-0 justify-start">
           <a href="#top" className="group flex min-w-0 items-center gap-3">
-            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#FAF0F2] font-serif text-sm font-semibold tracking-wider text-[#8C525C] transition-colors group-hover:bg-[#F4E3E6]">
-              C·C
-            </div>
+            <img
+              src={BUSINESS_INFO.logo}
+              alt="Cakes by Chocolates logo"
+              className="h-10 w-10 shrink-0 rounded-full object-cover shadow-sm transition-transform duration-200 group-hover:scale-105"
+            />
             <div className="min-w-0 leading-tight">
-              <span className="block truncate font-serif text-lg font-medium tracking-[0.01em] text-[#2E201C] sm:text-xl">
+              <span className="block truncate font-serif text-lg font-medium tracking-[0.01em] text-[#261411] sm:text-xl">
                 Cakes by Chocolates
               </span>
-              <span className="block truncate text-[11px] font-normal text-[#8C525C]">
+              <span className="block truncate text-[11px] font-medium text-[#A41628]">
                 Siddhapudur, Coimbatore
               </span>
             </div>
           </a>
         </div>
 
-        {/* Center: 5 Navigation Links Sharing One Continuous Fluid Color Wave */}
+        {/* Center: 5 Navigation Links Sharing One Continuous Fluid Scarlet Color Wave */}
         <nav
           ref={navRef}
           aria-label="Primary Navigation"
@@ -318,7 +317,7 @@ export function Navbar({ onOpenEnquiry }: NavbarProps) {
           <button
             type="button"
             onClick={() => onOpenEnquiry()}
-            className="inline-flex shrink-0 items-center gap-2 rounded-full bg-[#8C525C] px-5 py-2.5 text-xs font-medium tracking-wide text-[#FFFFFF] shadow-sm transition-all duration-200 hover:bg-[#2E201C]"
+            className="inline-flex shrink-0 items-center gap-2 rounded-full bg-gradient-to-r from-[#C81B32] via-[#A61527] to-[#87101F] px-5 py-2.5 text-xs font-medium tracking-wide text-[#FFFFFF] shadow-sm transition-all duration-200 hover:from-[#261411] hover:to-[#3E231D]"
           >
             <MessageSquare className="h-3.5 w-3.5" />
             <span>Enquiry</span>
@@ -327,7 +326,7 @@ export function Navbar({ onOpenEnquiry }: NavbarProps) {
           <button
             type="button"
             onClick={() => setMobileOpen((prev) => !prev)}
-            className="flex h-10 w-10 items-center justify-center rounded-full bg-[#FCF9F4] text-[#2E201C] lg:hidden"
+            className="flex h-10 w-10 items-center justify-center rounded-full bg-[#FCEFF1] text-[#261411] lg:hidden"
             aria-label="Toggle navigation"
           >
             {mobileOpen ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
@@ -348,8 +347,8 @@ export function Navbar({ onOpenEnquiry }: NavbarProps) {
                   onClick={() => setMobileOpen(false)}
                   className={`py-1.5 text-sm transition-colors duration-300 ${
                     isActive
-                      ? 'font-semibold text-[#9A3850]'
-                      : 'font-normal text-[#7D6B65] hover:text-[#2E201C]'
+                      ? 'font-semibold text-[#B51A2E]'
+                      : 'font-normal text-[#7A635F] hover:text-[#261411]'
                   }`}
                 >
                   {link.label}

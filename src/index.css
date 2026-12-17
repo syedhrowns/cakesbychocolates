@@ -4,21 +4,20 @@
 
 :root {
   --surface-white: #ffffff;
-  --surface-cream: #fcf9f4;
-  --surface-linen: #f7f3ec;
-  --surface-blush: #fdf7f8;
-  --surface-petal: #faf0f2;
-  --ink-cocoa: #2e201c;
-  --ink-muted: #6e5b55;
-  --rose-soft: #b87882;
-  --rose-deep: #8c525c;
-  --champagne-gold: #b89867;
+  --surface-snow: #fff9f9;
+  --surface-silk: #fceff1;
+  --surface-cocoa-cream: #f7f0ee;
+  --ink-brown: #261411;
+  --ink-cocoa: #5e4642;
+  --scarlet-brand: #da1e37;
+  --crimson-silky: #a41628;
+  --crimson-deep: #80101e;
 }
 
 html {
   scroll-behavior: smooth;
   background-color: #ffffff;
-  color: #2e201c;
+  color: #261411;
   font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
@@ -35,21 +34,21 @@ body {
   width: 6px;
 }
 ::-webkit-scrollbar-track {
-  background: #fcf9f4;
+  background: #fff9f9;
 }
 ::-webkit-scrollbar-thumb {
-  background: #e5d8d5;
+  background: #e2c5c8;
   border-radius: 999px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #b87882;
+  background: #a41628;
 }
 
 /* ==========================================================================
-   Leaflet Bakery Map Styling — Warm Ivory & Soft Rose-Blush Cartography
+   Leaflet Bakery Map Styling — Crisp White, Scarlet Red & Dark Brown Theme
    ========================================================================== */
 .bakery-map-tiles {
-  filter: sepia(0.08) saturate(0.82) hue-rotate(-12deg) contrast(0.98) brightness(1.02) !important;
+  filter: sepia(0.06) saturate(0.85) hue-rotate(-8deg) contrast(0.99) brightness(1.02) !important;
   transition: filter 0.4s ease;
 }
 
@@ -76,7 +75,7 @@ body {
   width: 100%;
   height: 100%;
   border-radius: 9999px;
-  background-color: rgba(154, 56, 80, 0.32);
+  background-color: rgba(218, 30, 55, 0.34);
   animation: bakeryRadarPing 2.4s cubic-bezier(0, 0, 0.2, 1) infinite;
 }
 
@@ -89,11 +88,11 @@ body {
 
 .leaflet-popup-content-wrapper {
   background: #ffffff !important;
-  color: #2e201c !important;
-  border: 1px solid rgba(140, 82, 92, 0.18) !important;
+  color: #261411 !important;
+  border: 1px solid rgba(164, 22, 40, 0.2) !important;
   border-radius: 16px !important;
   padding: 0 !important;
-  box-shadow: 0 14px 36px -10px rgba(46, 32, 28, 0.16) !important;
+  box-shadow: 0 14px 36px -10px rgba(38, 20, 17, 0.16) !important;
   overflow: hidden;
 }
 
@@ -104,13 +103,13 @@ body {
 
 .leaflet-popup-tip {
   background: #ffffff !important;
-  border: 1px solid rgba(140, 82, 92, 0.18) !important;
+  border: 1px solid rgba(164, 22, 40, 0.2) !important;
   box-shadow: none !important;
 }
 
 .leaflet-container {
   font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif !important;
-  background-color: #fdf7f8 !important;
+  background-color: #fff9f9 !important;
   z-index: 10;
 }
 

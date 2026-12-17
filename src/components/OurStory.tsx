@@ -10,13 +10,13 @@ export function OurStory() {
   return (
     <section
       id="story"
-      className="relative overflow-x-clip bg-gradient-to-b from-[#F9ECEF] via-[#FDF7F7] to-[#FFFFFF] py-24 lg:py-32"
+      className="relative overflow-x-clip bg-gradient-to-b from-[#FCEFF1] via-[#FFF7F8] to-[#FFFFFF] py-24 lg:py-32"
     >
       <div className="mx-auto grid max-w-7xl items-center gap-12 px-6 lg:grid-cols-12 lg:gap-16 lg:px-10">
-        {/* Left: Relevant photo showing roasted cashews, milled cashew flour, dark chocolate, and rose cake */}
+        {/* Left: Relevant photo showing roasted cashews, milled cashew flour, dark chocolate, and kaju katli */}
         <div className="lg:col-span-5">
           <ScrollReveal>
-            <div className="overflow-hidden rounded-3xl bg-[#FFFFFF] p-3 shadow-[0_18px_45px_-18px_rgba(46,32,28,0.1)]">
+            <div className="overflow-hidden rounded-3xl bg-[#FFFFFF] p-3 shadow-[0_18px_45px_-18px_rgba(38,20,17,0.12)]">
               <div className="overflow-hidden rounded-2xl">
                 <img
                   src="/images/story-kaju-chocolate.jpg"
@@ -26,14 +26,14 @@ export function OurStory() {
               </div>
               <div className="flex items-center justify-between px-3 pt-4 pb-2">
                 <div>
-                  <p className="font-serif text-xl font-medium text-[#2E201C]">
+                  <p className="font-serif text-xl font-medium text-[#261411]">
                     Kaju Katli &amp; Tempered Chocolate
                   </p>
-                  <p className="text-xs text-[#6E5B55]">
+                  <p className="text-xs text-[#5E4642]">
                     Cashew-nut flour craft · Singapore-trained patisserie
                   </p>
                 </div>
-                <span className="rounded-full bg-[#FAF0F2] px-3 py-1 text-xs font-medium text-[#8C525C]">
+                <span className="rounded-full bg-[#FCEFF1] px-3 py-1 text-xs font-medium text-[#A41628]">
                   Cashew Flour
                 </span>
               </div>
@@ -44,32 +44,32 @@ export function OurStory() {
         {/* Right Story & Chocolate Guide */}
         <div className="lg:col-span-7">
           <ScrollReveal delayMs={90}>
-            <p className="text-xs font-medium text-[#9C616B]">
+            <p className="text-xs font-medium text-[#B51A2E]">
               Our Story · Siddhapudur, Coimbatore
             </p>
-            <h2 className="mt-2 font-serif text-4xl font-normal leading-[1.12] text-[#2E201C] sm:text-5xl">
-              From <span className="italic text-[#A0626C]">kaju katli</span>{' '}
+            <h2 className="mt-2 font-serif text-4xl font-normal leading-[1.12] text-[#261411] sm:text-5xl">
+              From <span className="italic text-[#B51A2E]">kaju katli</span>{' '}
               tradition to pure chocolate baking.
             </h2>
-            <p className="mt-5 max-w-2xl text-sm font-light leading-relaxed text-[#6E5B55] sm:text-[15px]">
+            <p className="mt-5 max-w-2xl text-sm font-light leading-relaxed text-[#5E4642] sm:text-[15px]">
               Trained at the International Culinary and Pastry Academy in
               Singapore with experience across the US and Central Asia, Chef{' '}
-              <span className="font-medium text-[#2E201C]">Adhiban Shankar</span>{' '}
+              <span className="font-medium text-[#261411]">Adhiban Shankar</span>{' '}
               and{' '}
-              <span className="font-medium text-[#2E201C]">Rameez Raza</span>{' '}
-              founded Cakes by Chocolates on a simple idea: let real ingredients
-              shine. Instead of refined white flour or heavy fondant, signature
-              cakes use dry-roasted, freshly ground cashew and almond flours paired
-              with measured chocolate percentages.
+              <span className="font-medium text-[#261411]">Rameez Raza</span>{' '}
+              created the world&apos;s 1st creamy cashew flour cakes alongside
+              chocolate-first brownies and macaroons—replacing heavy fondant and
+              refined maida with dry-roasted nut flours and measured chocolate
+              percentages.
             </p>
 
             {/* Interactive Chocolate Strength Guide */}
-            <div className="mt-9 rounded-3xl bg-[#FFFFFF] p-6 shadow-[0_14px_38px_-16px_rgba(46,32,28,0.08)] sm:p-8">
+            <div className="mt-9 rounded-3xl bg-[#FFFFFF] p-6 shadow-[0_14px_38px_-16px_rgba(38,20,17,0.1)] ring-1 ring-[#261411]/5 sm:p-8">
               <div className="flex flex-wrap items-center justify-between gap-2">
-                <span className="text-sm font-medium text-[#8C525C]">
+                <span className="text-sm font-medium text-[#A41628]">
                   Chocolate Strength Guide
                 </span>
-                <span className="text-xs text-[#6E5B55]">
+                <span className="text-xs text-[#5E4642]">
                   Tap a percentage to see how it tastes
                 </span>
               </div>
@@ -84,8 +84,8 @@ export function OurStory() {
                       onClick={() => setActiveChocolate(item)}
                       className={`rounded-2xl px-2 py-3 text-center transition-all duration-200 ${
                         isActive
-                          ? 'bg-[#8C525C] text-[#FFFFFF] shadow-sm'
-                          : 'bg-[#FAF0F2] text-[#6E5B55] hover:bg-[#F3E2E6] hover:text-[#2E201C]'
+                          ? 'bg-gradient-to-b from-[#C81B32] to-[#981324] text-[#FFFFFF] shadow-sm'
+                          : 'bg-[#FCEFF1] text-[#5E4642] hover:bg-[#F7DCE0] hover:text-[#261411]'
                       }`}
                     >
                       <span className="block font-serif text-xl font-semibold tabular-nums sm:text-2xl">
@@ -99,16 +99,16 @@ export function OurStory() {
                 })}
               </div>
 
-              <div className="mt-5 rounded-2xl bg-[#FCF9F4] p-5">
+              <div className="mt-5 rounded-2xl bg-[#FFF9F9] p-5">
                 <div className="flex flex-wrap items-center gap-3">
-                  <span className="font-serif text-2xl font-medium tabular-nums text-[#2E201C]">
+                  <span className="font-serif text-2xl font-medium tabular-nums text-[#261411]">
                     {activeChocolate.percent} {activeChocolate.title}
                   </span>
-                  <span className="rounded-full bg-[#FAF0F2] px-3 py-0.5 text-xs font-medium text-[#8C525C]">
+                  <span className="rounded-full bg-[#FCEFF1] px-3 py-0.5 text-xs font-medium text-[#A41628]">
                     Used in {activeChocolate.use}
                   </span>
                 </div>
-                <p className="mt-1.5 text-sm font-light text-[#6E5B55]">
+                <p className="mt-1.5 text-sm font-light text-[#5E4642]">
                   {activeChocolate.note}
                 </p>
               </div>

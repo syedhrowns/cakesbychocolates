@@ -16,7 +16,6 @@ export function BakeryLeafletMap() {
   const BAKERY_COORDS = BUSINESS_INFO.coordinates;
   const DEFAULT_ZOOM = 16;
 
-  // Lazy mount when map nears viewport
   useEffect(() => {
     const observer = new IntersectionObserver(
       (entries) => {
@@ -74,11 +73,11 @@ export function BakeryLeafletMap() {
         className: 'bakery-map-tiles',
       }).addTo(map);
 
-      // Single Branded Pin for Cakes by Chocolates (only one address on the map)
+      // Single Branded WebP Logo Pin for Cakes by Chocolates
       const iconHtml = `
         <div class="bakery-pin-pulse relative flex items-center justify-center">
-          <div class="w-10 h-10 rounded-full bg-[#8C525C] text-[#FFFFFF] border-2 border-[#FFFFFF] shadow-lg flex items-center justify-center font-serif text-xs font-semibold tracking-wider">
-            C·C
+          <div class="w-11 h-11 rounded-full overflow-hidden border-2 border-[#FFFFFF] shadow-lg bg-[#DA1E37]">
+            <img src="${BUSINESS_INFO.logo}" alt="${BUSINESS_INFO.name}" class="w-full h-full object-cover" />
           </div>
         </div>
       `;
@@ -86,9 +85,9 @@ export function BakeryLeafletMap() {
       const customIcon = L.divIcon({
         html: iconHtml,
         className: 'custom-bakery-marker',
-        iconSize: [40, 40],
-        iconAnchor: [20, 20],
-        popupAnchor: [0, -22],
+        iconSize: [44, 44],
+        iconAnchor: [22, 22],
+        popupAnchor: [0, -24],
       });
 
       const marker = L.marker(BAKERY_COORDS, { icon: customIcon }).addTo(map);
@@ -96,13 +95,13 @@ export function BakeryLeafletMap() {
 
       const popupHtml = `
         <div class="p-4 max-w-[260px] font-sans bg-[#FFFFFF]">
-          <div class="text-[10px] font-medium uppercase tracking-[0.16em] text-[#9A3850] mb-1">
-            Walk-In Bakery
+          <div class="text-[10px] font-medium uppercase tracking-[0.16em] text-[#B51A2E] mb-1">
+            Walk-In Bakery · Own Delivery
           </div>
-          <h4 class="font-serif text-lg font-medium text-[#2E201C] leading-snug mb-1">
+          <h4 class="font-serif text-lg font-medium text-[#261411] leading-snug mb-1">
             ${BUSINESS_INFO.name}
           </h4>
-          <p class="text-xs text-[#6E5B55] leading-relaxed">
+          <p class="text-xs text-[#5E4642] leading-relaxed">
             ${BUSINESS_INFO.fullAddress}
           </p>
         </div>
@@ -164,14 +163,14 @@ export function BakeryLeafletMap() {
   return (
     <div
       ref={wrapperRef}
-      className="relative min-h-[360px] w-full flex-1 overflow-hidden rounded-2xl bg-[#FDF7F8]"
+      className="relative min-h-[360px] w-full flex-1 overflow-hidden rounded-2xl bg-[#FFF9F9]"
     >
       {shouldMount ? (
         <div ref={mapContainerRef} className="h-full min-h-[360px] w-full" />
       ) : (
-        <div className="flex h-full min-h-[360px] w-full flex-col items-center justify-center gap-3 bg-[#FDF7F8]">
-          <Compass className="h-7 w-7 text-[#8C525C]" />
-          <span className="text-xs font-medium uppercase tracking-[0.18em] text-[#6E5B55]">
+        <div className="flex h-full min-h-[360px] w-full flex-col items-center justify-center gap-3 bg-[#FFF9F9]">
+          <Compass className="h-7 w-7 text-[#B51A2E]" />
+          <span className="text-xs font-medium uppercase tracking-[0.18em] text-[#5E4642]">
             Loading Siddhapudur Map...
           </span>
         </div>
@@ -185,8 +184,8 @@ export function BakeryLeafletMap() {
             onClick={handleTogglePan}
             className={`flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[11px] font-medium shadow-md transition-colors ${
               isPanActive
-                ? 'bg-[#8C525C] text-[#FFFFFF]'
-                : 'bg-[#FFFFFF]/95 text-[#2E201C] ring-1 ring-[#2E201C]/10 backdrop-blur-sm'
+                ? 'bg-[#B51A2E] text-[#FFFFFF]'
+                : 'bg-[#FFFFFF]/95 text-[#261411] ring-1 ring-[#261411]/10 backdrop-blur-sm'
             }`}
             aria-label={
               isPanActive ? 'Lock map and scroll page' : 'Enable pan map'
@@ -199,7 +198,7 @@ export function BakeryLeafletMap() {
               </>
             ) : (
               <>
-                <Hand className="h-3 w-3 text-[#8C525C]" />
+                <Hand className="h-3 w-3 text-[#B51A2E]" />
                 <span>Pan Map</span>
               </>
             )}
@@ -213,7 +212,7 @@ export function BakeryLeafletMap() {
           <button
             type="button"
             onClick={handleZoomIn}
-            className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#FFFFFF]/95 text-base font-medium text-[#2E201C] shadow-sm ring-1 ring-[#2E201C]/10 backdrop-blur-sm transition-colors hover:bg-[#FAF0F2] hover:text-[#8C525C]"
+            className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#FFFFFF]/95 text-base font-medium text-[#261411] shadow-sm ring-1 ring-[#261411]/10 backdrop-blur-sm transition-colors hover:bg-[#FCEFF1] hover:text-[#B51A2E]"
             aria-label="Zoom In"
           >
             +
@@ -221,7 +220,7 @@ export function BakeryLeafletMap() {
           <button
             type="button"
             onClick={handleZoomOut}
-            className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#FFFFFF]/95 text-base font-medium text-[#2E201C] shadow-sm ring-1 ring-[#2E201C]/10 backdrop-blur-sm transition-colors hover:bg-[#FAF0F2] hover:text-[#8C525C]"
+            className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#FFFFFF]/95 text-base font-medium text-[#261411] shadow-sm ring-1 ring-[#261411]/10 backdrop-blur-sm transition-colors hover:bg-[#FCEFF1] hover:text-[#B51A2E]"
             aria-label="Zoom Out"
           >
             &minus;
@@ -229,7 +228,7 @@ export function BakeryLeafletMap() {
           <button
             type="button"
             onClick={handleResetView}
-            className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#FFFFFF]/95 text-[#2E201C] shadow-sm ring-1 ring-[#2E201C]/10 backdrop-blur-sm transition-colors hover:bg-[#FAF0F2] hover:text-[#8C525C]"
+            className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#FFFFFF]/95 text-[#261411] shadow-sm ring-1 ring-[#261411]/10 backdrop-blur-sm transition-colors hover:bg-[#FCEFF1] hover:text-[#B51A2E]"
             aria-label="Reset Map View"
             title="Center on Cakes by Chocolates"
           >

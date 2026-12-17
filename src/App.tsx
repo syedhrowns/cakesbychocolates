@@ -20,7 +20,7 @@ export function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#FFFFFF] text-[#2E201C]">
+    <div className="min-h-screen bg-[#FFFFFF] text-[#261411]">
       <Navbar onOpenEnquiry={handleOpenEnquiry} />
       <main>
         <HeroSection onOpenEnquiry={handleOpenEnquiry} />
