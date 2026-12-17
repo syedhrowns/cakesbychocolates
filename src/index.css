@@ -9,9 +9,9 @@
   --surface-cocoa-cream: #f7f0ee;
   --ink-brown: #261411;
   --ink-cocoa: #5e4642;
-  --scarlet-brand: #da1e37;
-  --crimson-silky: #a41628;
-  --crimson-deep: #80101e;
+  --scarlet-brand: #881928;
+  --crimson-silky: #731320;
+  --crimson-deep: #5e0e19;
 }
 
 html {
@@ -41,7 +41,7 @@ body {
   border-radius: 999px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #a41628;
+  background: #881928;
 }
 
 /* ==========================================================================
@@ -75,7 +75,7 @@ body {
   width: 100%;
   height: 100%;
   border-radius: 9999px;
-  background-color: rgba(218, 30, 55, 0.34);
+  background-color: rgba(136, 25, 40, 0.32);
   animation: bakeryRadarPing 2.4s cubic-bezier(0, 0, 0.2, 1) infinite;
 }
 
@@ -89,7 +89,7 @@ body {
 .leaflet-popup-content-wrapper {
   background: #ffffff !important;
   color: #261411 !important;
-  border: 1px solid rgba(164, 22, 40, 0.2) !important;
+  border: 1px solid rgba(136, 25, 40, 0.2) !important;
   border-radius: 16px !important;
   padding: 0 !important;
   box-shadow: 0 14px 36px -10px rgba(38, 20, 17, 0.16) !important;
@@ -103,7 +103,7 @@ body {
 
 .leaflet-popup-tip {
   background: #ffffff !important;
-  border: 1px solid rgba(164, 22, 40, 0.2) !important;
+  border: 1px solid rgba(136, 25, 40, 0.2) !important;
   box-shadow: none !important;
 }
 

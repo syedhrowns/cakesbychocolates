@@ -25,12 +25,12 @@ export function CupcakeBar({ onOpenEnquiry }: CupcakeBarProps) {
     >
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         <div className="mb-12 max-w-2xl">
-          <p className="text-xs font-medium text-[#B51A2E]">
+          <p className="font-brand text-[11px] font-semibold uppercase tracking-[0.16em] text-[#881928]">
             Custom Cupcake Bar · Assorted ₹40 / Piece
           </p>
           <h2 className="mt-2 font-serif text-4xl font-normal text-[#261411] sm:text-5xl">
             Build Your Own{' '}
-            <span className="italic text-[#B51A2E]">Cupcake</span>
+            <span className="italic text-[#881928]">Cupcake</span>
           </h2>
           <p className="mt-4 max-w-xl text-sm font-light leading-relaxed text-[#5E4642]">
             Pick your favorite sponge base, whipped chocolate mousse topping,
@@ -49,14 +49,14 @@ export function CupcakeBar({ onOpenEnquiry }: CupcakeBarProps) {
                     alt="Assorted vanilla, chocolate, and red velvet cupcakes with mousse toppings and drippings"
                     className="h-full w-full object-cover object-center"
                   />
-                  <span className="absolute bottom-4 left-4 rounded-full bg-white/95 px-4 py-1.5 font-serif text-base font-semibold tabular-nums text-[#A41628] shadow-sm backdrop-blur-sm">
+                  <span className="absolute bottom-4 left-4 rounded-full bg-white/95 px-4 py-1.5 font-serif text-base font-semibold tabular-nums text-[#7D1624] shadow-sm backdrop-blur-sm">
                     ₹{CUPCAKE_CONFIG.pricePerPiece} / Piece
                   </span>
                 </div>
 
                 {/* Selected Combination Summary */}
                 <div className="p-6 sm:p-7">
-                  <div className="flex items-center gap-2 text-xs font-medium text-[#A41628]">
+                  <div className="flex items-center gap-2 text-xs font-medium text-[#7D1624]">
                     <Sparkles className="h-3.5 w-3.5" />
                     <span>Your Selected Combination</span>
                   </div>
@@ -92,7 +92,7 @@ export function CupcakeBar({ onOpenEnquiry }: CupcakeBarProps) {
                       <span className="text-xs font-medium text-[#5E4642]">
                         3 · Dripping
                       </span>
-                      <span className="flex items-center gap-2.5 text-sm font-medium text-[#A41628]">
+                      <span className="flex items-center gap-2.5 text-sm font-medium text-[#7D1624]">
                         <span
                           className="h-3.5 w-3.5 rounded-full shadow-inner ring-1 ring-black/10"
                           style={{ backgroundColor: dripping.swatch }}
@@ -112,7 +112,7 @@ export function CupcakeBar({ onOpenEnquiry }: CupcakeBarProps) {
               <div className="space-y-8 rounded-3xl bg-[#FFFFFF] p-6 shadow-[0_18px_45px_-18px_rgba(38,20,17,0.1)] sm:p-8">
                 {/* Step 1: Base */}
                 <div>
-                  <p className="text-xs font-medium text-[#A41628]">
+                  <p className="font-brand text-[11px] font-semibold uppercase tracking-[0.14em] text-[#7D1624]">
                     Step 1 · Choose Base
                   </p>
                   <div className="mt-3 grid gap-3 sm:grid-cols-3">
@@ -125,8 +125,8 @@ export function CupcakeBar({ onOpenEnquiry }: CupcakeBarProps) {
                           onClick={() => setBase(opt)}
                           className={`flex items-start gap-3 rounded-2xl p-3.5 text-left transition-all ${
                             selected
-                              ? 'bg-gradient-to-br from-[#C81B32] to-[#981324] text-[#FFFFFF] shadow-sm'
-                              : 'bg-[#FFF9F9] text-[#261411] hover:bg-[#FCEFF1]'
+                              ? 'bg-gradient-to-br from-[#881928] to-[#63111C] text-[#FFFFFF] shadow-sm'
+                              : 'bg-[#FFF9F9] text-[#261411] hover:bg-[#FAF2F3]'
                           }`}
                         >
                           <span
@@ -151,7 +151,7 @@ export function CupcakeBar({ onOpenEnquiry }: CupcakeBarProps) {
 
                 {/* Step 2: Topping */}
                 <div>
-                  <p className="text-xs font-medium text-[#A41628]">
+                  <p className="font-brand text-[11px] font-semibold uppercase tracking-[0.14em] text-[#7D1624]">
                     Step 2 · Choose Mousse Topping
                   </p>
                   <div className="mt-3 grid gap-3 sm:grid-cols-2">
@@ -164,8 +164,8 @@ export function CupcakeBar({ onOpenEnquiry }: CupcakeBarProps) {
                           onClick={() => setTopping(opt)}
                           className={`flex items-start gap-3 rounded-2xl p-3.5 text-left transition-all ${
                             selected
-                              ? 'bg-gradient-to-br from-[#C81B32] to-[#981324] text-[#FFFFFF] shadow-sm'
-                              : 'bg-[#FFF9F9] text-[#261411] hover:bg-[#FCEFF1]'
+                              ? 'bg-gradient-to-br from-[#881928] to-[#63111C] text-[#FFFFFF] shadow-sm'
+                              : 'bg-[#FFF9F9] text-[#261411] hover:bg-[#FAF2F3]'
                           }`}
                         >
                           <span
@@ -190,7 +190,7 @@ export function CupcakeBar({ onOpenEnquiry }: CupcakeBarProps) {
 
                 {/* Step 3: Dripping */}
                 <div>
-                  <p className="text-xs font-medium text-[#A41628]">
+                  <p className="font-brand text-[11px] font-semibold uppercase tracking-[0.14em] text-[#7D1624]">
                     Step 3 · Choose Sauce Dripping
                   </p>
                   <div className="mt-3 grid gap-3 sm:grid-cols-2">
@@ -203,8 +203,8 @@ export function CupcakeBar({ onOpenEnquiry }: CupcakeBarProps) {
                           onClick={() => setDripping(opt)}
                           className={`flex items-start gap-3 rounded-2xl p-3.5 text-left transition-all ${
                             selected
-                              ? 'bg-gradient-to-br from-[#C81B32] to-[#981324] text-[#FFFFFF] shadow-sm'
-                              : 'bg-[#FFF9F9] text-[#261411] hover:bg-[#FCEFF1]'
+                              ? 'bg-gradient-to-br from-[#881928] to-[#63111C] text-[#FFFFFF] shadow-sm'
+                              : 'bg-[#FFF9F9] text-[#261411] hover:bg-[#FAF2F3]'
                           }`}
                         >
                           <span
@@ -235,7 +235,7 @@ export function CupcakeBar({ onOpenEnquiry }: CupcakeBarProps) {
                   <button
                     type="button"
                     onClick={handleEnquireCupcakes}
-                    className="inline-flex shrink-0 items-center justify-center gap-2.5 rounded-full bg-gradient-to-r from-[#C81B32] via-[#A61527] to-[#87101F] px-7 py-3.5 text-xs font-medium text-[#FFFFFF] transition-all hover:from-[#261411] hover:to-[#3E231D]"
+                    className="inline-flex shrink-0 items-center justify-center gap-2.5 rounded-full bg-gradient-to-r from-[#881928] via-[#731320] to-[#5E0E19] px-7 py-3.5 font-brand text-xs font-semibold uppercase tracking-[0.12em] text-[#FFFFFF] shadow-sm shadow-[#5E0E19]/20 transition-all hover:from-[#5E0E19] hover:to-[#261411]"
                   >
                     <MessageSquare className="h-3.5 w-3.5" />
                     <span>Enquire for Cupcakes</span>

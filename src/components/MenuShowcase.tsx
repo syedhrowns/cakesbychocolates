@@ -65,11 +65,11 @@ export function MenuShowcase({ onOpenEnquiry }: MenuShowcaseProps) {
         {/* Header & Filters */}
         <div className="flex flex-col justify-between gap-6 pb-10 lg:flex-row lg:items-end">
           <div>
-            <p className="text-xs font-medium text-[#B51A2E]">
+            <p className="font-brand text-[11px] font-semibold uppercase tracking-[0.16em] text-[#881928]">
               In-Store Menu · Freshly Made Daily
             </p>
             <h2 className="mt-2 font-serif text-4xl font-normal text-[#261411] sm:text-5xl">
-              Our Bakery <span className="italic text-[#B51A2E]">Menu</span>
+              Our Bakery <span className="italic text-[#881928]">Menu</span>
             </h2>
           </div>
 
@@ -81,10 +81,10 @@ export function MenuShowcase({ onOpenEnquiry }: MenuShowcaseProps) {
                   key={category}
                   type="button"
                   onClick={() => setActiveCategory(category)}
-                  className={`shrink-0 whitespace-nowrap rounded-full px-5 py-2 text-xs font-medium transition-all duration-200 ${
+                  className={`shrink-0 whitespace-nowrap rounded-full px-5 py-2 font-brand text-[11px] font-semibold uppercase tracking-[0.1em] transition-all duration-200 ${
                     active
-                      ? 'bg-gradient-to-r from-[#C81B32] to-[#981324] text-[#FFFFFF] shadow-sm'
-                      : 'bg-[#FFF5F6] text-[#5E4642] ring-1 ring-[#261411]/10 hover:bg-[#FCEFF1] hover:text-[#261411]'
+                      ? 'bg-gradient-to-r from-[#881928] to-[#63111C] text-[#FFFFFF] shadow-sm'
+                      : 'bg-[#FAF2F3] text-[#5E4642] ring-1 ring-[#881928]/15 hover:bg-[#F3E2E4] hover:text-[#7D1624]'
                   }`}
                 >
                   {category === 'All' ? 'All Items' : category}
@@ -116,7 +116,7 @@ export function MenuShowcase({ onOpenEnquiry }: MenuShowcaseProps) {
                       />
                     </div>
                     <div className="px-3 pt-5 pb-3">
-                      <span className="text-xs font-medium text-[#B51A2E]">
+                      <span className="font-brand text-[10px] font-semibold uppercase tracking-[0.14em] text-[#881928]">
                         {editorial.eyebrow}
                       </span>
                       <h3 className="mt-1 font-serif text-3xl font-normal text-[#261411]">
@@ -169,7 +169,7 @@ export function MenuShowcase({ onOpenEnquiry }: MenuShowcaseProps) {
                               </span>
 
                               {item.cacaoPercent && (
-                                <span className="rounded-full bg-[#FCEFF1] px-3 py-0.5 text-xs font-medium tabular-nums text-[#A41628]">
+                                <span className="rounded-full bg-[#FAF2F3] px-3 py-0.5 text-xs font-medium tabular-nums text-[#7D1624]">
                                   {item.cacaoPercent}
                                 </span>
                               )}
@@ -209,7 +209,7 @@ export function MenuShowcase({ onOpenEnquiry }: MenuShowcaseProps) {
                                   } — ₹${displayPrice}`
                                 )
                               }
-                              className="rounded-full bg-[#FCEFF1] px-5 py-2 text-xs font-medium text-[#A41628] transition-colors hover:bg-[#B51A2E] hover:text-[#FFFFFF]"
+                              className="rounded-full bg-[#FAF2F3] px-5 py-2 font-brand text-[11px] font-semibold uppercase tracking-[0.1em] text-[#7D1624] ring-1 ring-[#881928]/15 transition-all hover:bg-gradient-to-r hover:from-[#881928] hover:to-[#63111C] hover:text-[#FFFFFF]"
                             >
                               Enquire in Store
                             </button>
@@ -222,11 +222,11 @@ export function MenuShowcase({ onOpenEnquiry }: MenuShowcaseProps) {
                                   type="checkbox"
                                   checked={withScoop}
                                   onChange={() => handleToggleScoop(item.id)}
-                                  className="h-3.5 w-3.5 rounded accent-[#B51A2E]"
+                                  className="h-3.5 w-3.5 rounded accent-[#881928]"
                                 />
                                 <span>Add On: Vanilla Scoop</span>
                               </span>
-                              <span className="font-semibold tabular-nums text-[#A41628]">
+                              <span className="font-semibold tabular-nums text-[#7D1624]">
                                 +₹{VANILLA_SCOOP_ADDON.price}
                               </span>
                             </label>

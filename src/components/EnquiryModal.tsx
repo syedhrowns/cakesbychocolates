@@ -133,7 +133,7 @@ export function EnquiryModal({
         {/* Header */}
         <div className="flex items-center justify-between bg-[#FFF9F9] px-6 py-5 sm:px-8">
           <div>
-            <p className="text-xs font-medium text-[#A41628]">
+            <p className="font-brand text-[10px] font-semibold uppercase tracking-[0.14em] text-[#881928]">
               In-Store, Own Delivery &amp; Cake Enquiries
             </p>
             <h3 className="mt-1 font-serif text-3xl font-normal text-[#261411]">
@@ -214,14 +214,14 @@ export function EnquiryModal({
                   href={buildWhatsAppHref()}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex w-full items-center justify-center gap-2.5 rounded-full bg-gradient-to-r from-[#C81B32] via-[#A61527] to-[#87101F] py-3.5 text-xs font-medium text-[#FFFFFF] transition-all hover:from-[#261411] hover:to-[#3E231D]"
+                  className="inline-flex w-full items-center justify-center gap-2.5 rounded-full bg-gradient-to-r from-[#881928] via-[#731320] to-[#5E0E19] py-3.5 font-brand text-[11px] font-semibold uppercase tracking-[0.12em] text-[#FFFFFF] transition-all hover:from-[#5E0E19] hover:to-[#261411]"
                 >
                   <MessageCircle className="h-4 w-4" />
                   <span>Send on WhatsApp ({BUSINESS_INFO.phoneDisplay})</span>
                 </a>
                 <a
                   href={BUSINESS_INFO.phoneHref}
-                  className="inline-flex w-full items-center justify-center gap-2.5 rounded-full bg-[#FCEFF1] py-3.5 text-xs font-medium text-[#A41628] transition-colors hover:bg-[#F7DCE0]"
+                  className="inline-flex w-full items-center justify-center gap-2.5 rounded-full bg-[#FAF2F3] py-3.5 font-brand text-[11px] font-semibold uppercase tracking-[0.12em] text-[#7D1624] ring-1 ring-[#881928]/15 transition-colors hover:bg-[#F3E2E4]"
                 >
                   <Phone className="h-4 w-4" />
                   <span>Call Bakery Directly</span>
@@ -392,13 +392,13 @@ export function EnquiryModal({
               <div className="flex flex-col gap-2.5 pt-2 sm:flex-row">
                 <button
                   type="submit"
-                  className="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#C81B32] via-[#A61527] to-[#87101F] px-6 py-3.5 text-xs font-medium text-[#FFFFFF] transition-all hover:from-[#261411] hover:to-[#3E231D]"
+                  className="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#881928] via-[#731320] to-[#5E0E19] px-6 py-3.5 font-brand text-[11px] font-semibold uppercase tracking-[0.12em] text-[#FFFFFF] shadow-sm shadow-[#5E0E19]/20 transition-all hover:from-[#5E0E19] hover:to-[#261411]"
                 >
                   <span>Prepare Enquiry</span>
                 </button>
                 <a
                   href={BUSINESS_INFO.phoneHref}
-                  className="inline-flex items-center justify-center gap-2 rounded-full bg-[#FCEFF1] px-5 py-3.5 text-xs font-medium text-[#A41628] transition-colors hover:bg-[#F7DCE0]"
+                  className="inline-flex items-center justify-center gap-2 rounded-full bg-[#FAF2F3] px-5 py-3.5 font-brand text-[11px] font-semibold uppercase tracking-[0.12em] text-[#7D1624] ring-1 ring-[#881928]/15 transition-colors hover:bg-[#F3E2E4]"
                 >
                   <Phone className="h-3.5 w-3.5" />
                   <span>Call Now</span>

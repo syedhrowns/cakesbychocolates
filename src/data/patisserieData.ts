@@ -57,6 +57,7 @@ export const HERO_GALLERY = [
 export const BUSINESS_INFO = {
   name: 'Cakes by Chocolates',
   logo: '/images/brand-logo.webp',
+  mark: '/images/brand-mark.webp',
   tagline: 'Chocolate-first Cakes & Desserts.',
   subTagline: "World's 1st Creamy Cashew Flour Cakes, Brownies & Macaroons",
   shortAddress: '797, VKK Menon Rd, Siddhapudur, Coimbatore 641044',

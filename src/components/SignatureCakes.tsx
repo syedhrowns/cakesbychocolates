@@ -15,12 +15,12 @@ export function SignatureCakes({ onOpenEnquiry }: SignatureCakesProps) {
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <div className="max-w-2xl">
-            <p className="text-xs font-medium text-[#B51A2E]">
+            <p className="font-brand text-[11px] font-semibold uppercase tracking-[0.16em] text-[#881928]">
               Made to Order · Celebration Cakes
             </p>
             <h2 className="mt-2 font-serif text-4xl font-normal text-[#261411] sm:text-5xl">
               Signature{' '}
-              <span className="italic text-[#B51A2E]">Celebration Cakes</span>
+              <span className="italic text-[#881928]">Celebration Cakes</span>
             </h2>
           </div>
           <p className="max-w-sm text-[13.5px] font-light leading-relaxed text-[#5E4642]">
@@ -41,13 +41,13 @@ export function SignatureCakes({ onOpenEnquiry }: SignatureCakesProps) {
                       alt={cake.title}
                       className="h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
                     />
-                    <span className="absolute top-4 left-4 rounded-full bg-white/95 px-3.5 py-1 text-xs font-medium text-[#A41628] shadow-sm backdrop-blur-sm">
+                    <span className="absolute top-4 left-4 rounded-full bg-white/95 px-3.5 py-1 font-brand text-[10px] font-semibold uppercase tracking-[0.12em] text-[#7D1624] shadow-sm backdrop-blur-sm">
                       {cake.badge}
                     </span>
                   </div>
 
                   <div className="p-6 sm:p-7">
-                    <p className="text-xs font-medium text-[#B51A2E]">
+                    <p className="text-xs font-medium text-[#881928]">
                       {cake.subtitle}
                     </p>
                     <h3 className="mt-2 font-serif text-3xl font-normal text-[#261411]">
@@ -66,7 +66,7 @@ export function SignatureCakes({ onOpenEnquiry }: SignatureCakesProps) {
                     onClick={() =>
                       onOpenEnquiry(`Custom Cake Enquiry: ${cake.title}`)
                     }
-                    className="mt-3 inline-flex items-center gap-1.5 text-xs font-medium text-[#A41628] transition-colors hover:text-[#261411]"
+                    className="mt-3 inline-flex items-center gap-1.5 font-brand text-[11px] font-semibold uppercase tracking-[0.12em] text-[#7D1624] transition-colors hover:text-[#261411]"
                   >
                     <span>Enquire About This Cake</span>
                     <ArrowUpRight className="h-3.5 w-3.5" />

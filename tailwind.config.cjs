@@ -5,7 +5,8 @@ module.exports = {
     extend: {
       fontFamily: {
         serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
-        sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+        sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont, sans-serif'],
+        brand: ['"Montserrat"', '"Plus Jakarta Sans"', 'sans-serif'],
       },
     },
   },

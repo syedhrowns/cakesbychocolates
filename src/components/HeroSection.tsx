@@ -49,16 +49,16 @@ export function HeroSection({ onOpenEnquiry }: HeroSectionProps) {
       <div className="mx-auto grid w-full max-w-7xl items-center gap-12 px-6 lg:grid-cols-12 lg:gap-14 lg:px-10">
         {/* Left Copy */}
         <div className="lg:col-span-6">
-          <div className="mb-6 inline-flex items-center gap-2 rounded-full bg-[#FCEFF1] px-4 py-1.5 ring-1 ring-[#DA1E37]/15">
-            <Sparkles className="h-3.5 w-3.5 text-[#B51A2E]" />
-            <span className="text-xs font-medium text-[#A41628]">
+          <div className="mb-6 inline-flex items-center gap-2 rounded-full bg-[#FCEFF1] px-4 py-1.5 ring-1 ring-[#881928]/15">
+            <Sparkles className="h-3.5 w-3.5 text-[#881928]" />
+            <span className="font-brand text-[11px] font-medium tracking-[0.06em] text-[#7D1624]">
               797, VKK Menon Rd · Siddhapudur, Coimbatore
             </span>
           </div>
 
           <h1 className="font-serif text-5xl font-normal leading-[1.06] tracking-[-0.01em] text-[#261411] sm:text-6xl lg:text-[62px]">
             Chocolate-First{' '}
-            <span className="block italic text-[#B51A2E]">
+            <span className="block italic text-[#881928]">
               Cakes &amp; Desserts.
             </span>
           </h1>
@@ -73,7 +73,7 @@ export function HeroSection({ onOpenEnquiry }: HeroSectionProps) {
           <div className="mt-8 flex flex-wrap items-center gap-4">
             <a
               href="#menu"
-              className="group inline-flex items-center gap-2.5 rounded-full bg-gradient-to-r from-[#C81B32] via-[#A61527] to-[#87101F] px-7 py-3.5 text-sm font-medium text-[#FFFFFF] shadow-sm transition-all duration-200 hover:from-[#261411] hover:to-[#3E231D]"
+              className="group inline-flex items-center gap-2.5 rounded-full bg-gradient-to-r from-[#881928] via-[#731320] to-[#5E0E19] px-7 py-3.5 font-brand text-xs font-semibold uppercase tracking-[0.12em] text-[#FFFFFF] shadow-sm shadow-[#5E0E19]/20 transition-all duration-200 hover:from-[#5E0E19] hover:to-[#261411]"
             >
               <span>View Menu</span>
               <ArrowDownRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:translate-y-0.5" />
@@ -81,7 +81,7 @@ export function HeroSection({ onOpenEnquiry }: HeroSectionProps) {
             <button
               type="button"
               onClick={() => onOpenEnquiry('Bakery Visit & Custom Cake Enquiry')}
-              className="inline-flex items-center gap-2.5 rounded-full bg-[#FFFFFF] px-7 py-3.5 text-sm font-medium text-[#261411] shadow-sm ring-1 ring-[#261411]/10 transition-all duration-200 hover:bg-[#FCEFF1] hover:text-[#A41628]"
+              className="inline-flex items-center gap-2.5 rounded-full bg-[#FAF2F3] px-7 py-3.5 font-brand text-xs font-semibold uppercase tracking-[0.12em] text-[#7D1624] ring-1 ring-[#881928]/15 transition-all duration-200 hover:bg-[#F3E2E4] hover:text-[#5E0E19]"
             >
               <span>Make an Enquiry</span>
             </button>
@@ -90,7 +90,7 @@ export function HeroSection({ onOpenEnquiry }: HeroSectionProps) {
           {/* Light Editorial Metrics */}
           <div className="mt-11 grid grid-cols-3 gap-5 pt-2">
             <div>
-              <p className="font-serif text-2xl font-semibold tabular-nums text-[#B51A2E] sm:text-3xl">
+              <p className="font-serif text-2xl font-semibold tabular-nums text-[#881928] sm:text-3xl">
                 35% – 55%
               </p>
               <p className="mt-1 text-xs text-[#5E4642]">
@@ -98,7 +98,7 @@ export function HeroSection({ onOpenEnquiry }: HeroSectionProps) {
               </p>
             </div>
             <div>
-              <p className="font-serif text-2xl font-semibold tabular-nums text-[#B51A2E] sm:text-3xl">
+              <p className="font-serif text-2xl font-semibold tabular-nums text-[#881928] sm:text-3xl">
                 {BUSINESS_INFO.ratings.justdial}
               </p>
               <p className="mt-1 text-xs text-[#5E4642]">
@@ -106,7 +106,7 @@ export function HeroSection({ onOpenEnquiry }: HeroSectionProps) {
               </p>
             </div>
             <div>
-              <p className="font-serif text-2xl font-semibold text-[#B51A2E] sm:text-3xl">
+              <p className="font-serif text-2xl font-semibold text-[#881928] sm:text-3xl">
                 The Hindu
               </p>
               <p className="mt-1 text-xs text-[#5E4642]">
@@ -155,8 +155,8 @@ export function HeroSection({ onOpenEnquiry }: HeroSectionProps) {
                   }}
                   className={`h-1.5 rounded-full transition-all duration-300 ${
                     activeDot === idx
-                      ? 'w-7 bg-[#B51A2E]'
-                      : 'w-1.5 bg-[#E6C5C9] hover:bg-[#DA1E37]'
+                      ? 'w-7 bg-[#881928]'
+                      : 'w-1.5 bg-[#E6C5C9] hover:bg-[#A62838]'
                   }`}
                 />
               ))}

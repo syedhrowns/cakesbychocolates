@@ -237,15 +237,15 @@ export function Navbar({ onOpenEnquiry }: NavbarProps) {
     const rightCore = Math.round(x + halfWidth * 0.48);
     const rightEdge = Math.round(x + halfWidth);
 
-    // Blend smoothly between muted cocoa (#7A635F) and silky scarlet dark red (#B51A2E)
-    const rPeak = Math.round(122 + (181 - 122) * opacity);
-    const gPeak = Math.round(99 + (26 - 99) * opacity);
-    const bPeak = Math.round(95 + (46 - 95) * opacity);
+    // Blend smoothly between muted cocoa (#7A635F) and rich silky dark red (#881928)
+    const rPeak = Math.round(122 + (136 - 122) * opacity);
+    const gPeak = Math.round(99 + (25 - 99) * opacity);
+    const bPeak = Math.round(95 + (40 - 95) * opacity);
     const peakColor = `rgb(${rPeak}, ${gPeak}, ${bPeak})`;
 
-    const rMid = Math.round(122 + (206 - 122) * opacity);
-    const gMid = Math.round(99 + (48 - 99) * opacity);
-    const bMid = Math.round(95 + (68 - 95) * opacity);
+    const rMid = Math.round(122 + (164 - 122) * opacity);
+    const gMid = Math.round(99 + (42 - 99) * opacity);
+    const bMid = Math.round(95 + (58 - 95) * opacity);
     const midColor = `rgb(${rMid}, ${gMid}, ${bMid})`;
 
     return `linear-gradient(90deg, #7A635F ${leftEdge}px, ${midColor} ${leftCore}px, ${peakColor} ${Math.round(
@@ -258,20 +258,20 @@ export function Navbar({ onOpenEnquiry }: NavbarProps) {
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-[#FFFFFF]/95 py-4 backdrop-blur-md shadow-[0_1px_0_rgba(38,20,17,0.06)]">
       <div className="flex w-full items-center justify-between gap-4 px-5 sm:px-8 lg:grid lg:grid-cols-[1fr_auto_1fr] lg:px-12">
-        {/* Far Left: Brand Logo (Enhanced WebP) & Name */}
+        {/* Far Left: Official Stacked Brand Lockup (Red Mark + CAKES / BY CHOCOLATES) */}
         <div className="flex min-w-0 justify-start">
-          <a href="#top" className="group flex min-w-0 items-center gap-3">
+          <a href="#top" className="group flex min-w-0 items-center gap-2.5 sm:gap-3">
             <img
-              src={BUSINESS_INFO.logo}
-              alt="Cakes by Chocolates logo"
-              className="h-10 w-10 shrink-0 rounded-full object-cover shadow-sm transition-transform duration-200 group-hover:scale-105"
+              src={BUSINESS_INFO.mark}
+              alt="Cakes by Chocolates emblem"
+              className="h-9 w-9 shrink-0 object-contain transition-transform duration-200 group-hover:scale-105 sm:h-10 sm:w-10"
             />
-            <div className="min-w-0 leading-tight">
-              <span className="block truncate font-serif text-lg font-medium tracking-[0.01em] text-[#261411] sm:text-xl">
-                Cakes by Chocolates
+            <div className="min-w-0 font-brand leading-none text-[#8F1626]">
+              <span className="block truncate text-[17px] font-bold tracking-[0.06em] sm:text-[20px]">
+                CAKES
               </span>
-              <span className="block truncate text-[11px] font-medium text-[#A41628]">
-                Siddhapudur, Coimbatore
+              <span className="mt-1 block truncate text-[8.5px] font-medium tracking-[0.16em] text-[#7D1624] sm:text-[9.5px] sm:tracking-[0.18em]">
+                BY CHOCOLATES
               </span>
             </div>
           </a>
@@ -317,7 +317,7 @@ export function Navbar({ onOpenEnquiry }: NavbarProps) {
           <button
             type="button"
             onClick={() => onOpenEnquiry()}
-            className="inline-flex shrink-0 items-center gap-2 rounded-full bg-gradient-to-r from-[#C81B32] via-[#A61527] to-[#87101F] px-5 py-2.5 text-xs font-medium tracking-wide text-[#FFFFFF] shadow-sm transition-all duration-200 hover:from-[#261411] hover:to-[#3E231D]"
+            className="inline-flex shrink-0 items-center gap-2 rounded-full bg-gradient-to-r from-[#881928] via-[#731320] to-[#5E0E19] px-5 py-2.5 font-brand text-[11px] font-semibold uppercase tracking-[0.12em] text-[#FFFFFF] shadow-sm shadow-[#5E0E19]/20 transition-all duration-200 hover:from-[#5E0E19] hover:to-[#261411]"
           >
             <MessageSquare className="h-3.5 w-3.5" />
             <span>Enquiry</span>
@@ -326,7 +326,7 @@ export function Navbar({ onOpenEnquiry }: NavbarProps) {
           <button
             type="button"
             onClick={() => setMobileOpen((prev) => !prev)}
-            className="flex h-10 w-10 items-center justify-center rounded-full bg-[#FCEFF1] text-[#261411] lg:hidden"
+            className="flex h-10 w-10 items-center justify-center rounded-full bg-[#FAF2F3] text-[#261411] lg:hidden"
             aria-label="Toggle navigation"
           >
             {mobileOpen ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
@@ -347,7 +347,7 @@ export function Navbar({ onOpenEnquiry }: NavbarProps) {
                   onClick={() => setMobileOpen(false)}
                   className={`py-1.5 text-sm transition-colors duration-300 ${
                     isActive
-                      ? 'font-semibold text-[#B51A2E]'
+                      ? 'font-semibold text-[#881928]'
                       : 'font-normal text-[#7A635F] hover:text-[#261411]'
                   }`}
                 >

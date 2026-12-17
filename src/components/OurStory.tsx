@@ -33,7 +33,7 @@ export function OurStory() {
                     Cashew-nut flour craft · Singapore-trained patisserie
                   </p>
                 </div>
-                <span className="rounded-full bg-[#FCEFF1] px-3 py-1 text-xs font-medium text-[#A41628]">
+                <span className="rounded-full bg-[#FAF2F3] px-3 py-1 font-brand text-[10px] font-semibold uppercase tracking-[0.1em] text-[#7D1624]">
                   Cashew Flour
                 </span>
               </div>
@@ -44,11 +44,11 @@ export function OurStory() {
         {/* Right Story & Chocolate Guide */}
         <div className="lg:col-span-7">
           <ScrollReveal delayMs={90}>
-            <p className="text-xs font-medium text-[#B51A2E]">
+            <p className="font-brand text-[11px] font-semibold uppercase tracking-[0.16em] text-[#881928]">
               Our Story · Siddhapudur, Coimbatore
             </p>
             <h2 className="mt-2 font-serif text-4xl font-normal leading-[1.12] text-[#261411] sm:text-5xl">
-              From <span className="italic text-[#B51A2E]">kaju katli</span>{' '}
+              From <span className="italic text-[#881928]">kaju katli</span>{' '}
               tradition to pure chocolate baking.
             </h2>
             <p className="mt-5 max-w-2xl text-sm font-light leading-relaxed text-[#5E4642] sm:text-[15px]">
@@ -66,7 +66,7 @@ export function OurStory() {
             {/* Interactive Chocolate Strength Guide */}
             <div className="mt-9 rounded-3xl bg-[#FFFFFF] p-6 shadow-[0_14px_38px_-16px_rgba(38,20,17,0.1)] ring-1 ring-[#261411]/5 sm:p-8">
               <div className="flex flex-wrap items-center justify-between gap-2">
-                <span className="text-sm font-medium text-[#A41628]">
+                <span className="text-sm font-medium text-[#881928]">
                   Chocolate Strength Guide
                 </span>
                 <span className="text-xs text-[#5E4642]">
@@ -84,8 +84,8 @@ export function OurStory() {
                       onClick={() => setActiveChocolate(item)}
                       className={`rounded-2xl px-2 py-3 text-center transition-all duration-200 ${
                         isActive
-                          ? 'bg-gradient-to-b from-[#C81B32] to-[#981324] text-[#FFFFFF] shadow-sm'
-                          : 'bg-[#FCEFF1] text-[#5E4642] hover:bg-[#F7DCE0] hover:text-[#261411]'
+                          ? 'bg-gradient-to-b from-[#881928] to-[#63111C] text-[#FFFFFF] shadow-sm'
+                          : 'bg-[#FAF2F3] text-[#5E4642] hover:bg-[#F3E2E4] hover:text-[#261411]'
                       }`}
                     >
                       <span className="block font-serif text-xl font-semibold tabular-nums sm:text-2xl">
@@ -104,7 +104,7 @@ export function OurStory() {
                   <span className="font-serif text-2xl font-medium tabular-nums text-[#261411]">
                     {activeChocolate.percent} {activeChocolate.title}
                   </span>
-                  <span className="rounded-full bg-[#FCEFF1] px-3 py-0.5 text-xs font-medium text-[#A41628]">
+                  <span className="rounded-full bg-[#FAF2F3] px-3 py-0.5 text-xs font-medium text-[#7D1624]">
                     Used in {activeChocolate.use}
                   </span>
                 </div>
