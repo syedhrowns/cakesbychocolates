@@ -44,7 +44,7 @@ export function HeroSection({ onOpenEnquiry }: HeroSectionProps) {
   return (
     <section
       id="top"
-      className="relative flex min-h-screen items-center overflow-x-clip bg-gradient-to-br from-[#FFFFFF] via-[#FCF9F4] to-[#FAF0F2] pt-24 pb-16 lg:pt-24 lg:pb-16"
+      className="relative flex min-h-screen items-center overflow-x-clip bg-gradient-to-br from-[#FFFFFF] via-[#FCF8F6] to-[#F9ECEF] pt-24 pb-16 lg:pt-24 lg:pb-16"
     >
       <div className="mx-auto grid w-full max-w-7xl items-center gap-12 px-6 lg:grid-cols-12 lg:gap-14 lg:px-10">
         {/* Left Copy */}
@@ -63,7 +63,7 @@ export function HeroSection({ onOpenEnquiry }: HeroSectionProps) {
             </span>
           </h1>
 
-          <p className="mt-6 max-w-xl text-base font-light leading-relaxed text-[#6E5B55] sm:text-lg">
+          <p className="mt-5 max-w-lg text-sm font-light leading-relaxed text-[#6E5B55] sm:text-[15px]">
             Coimbatore&apos;s neighborhood specialty chocolate bakery—handcrafting
             brownies, warm choco lava, custom cupcakes, and celebration cakes
             using pure chocolate percentages and house-milled cashew and almond
@@ -73,7 +73,7 @@ export function HeroSection({ onOpenEnquiry }: HeroSectionProps) {
           <div className="mt-8 flex flex-wrap items-center gap-4">
             <a
               href="#menu"
-              className="group inline-flex items-center gap-2.5 rounded-full bg-[#8C525C] px-7 py-3.5 text-sm font-medium text-[#FFFFFF] shadow-sm transition-all duration-200 hover:bg-[#2E201C]"
+              className="group inline-flex items-center gap-2.5 rounded-full bg-gradient-to-r from-[#8C525C] to-[#A0626C] px-7 py-3.5 text-sm font-medium text-[#FFFFFF] shadow-sm transition-all duration-200 hover:from-[#2E201C] hover:to-[#45312B]"
             >
               <span>View Menu</span>
               <ArrowDownRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:translate-y-0.5" />

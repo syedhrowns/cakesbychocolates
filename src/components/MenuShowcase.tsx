@@ -59,7 +59,7 @@ export function MenuShowcase({ onOpenEnquiry }: MenuShowcaseProps) {
   return (
     <section
       id="menu"
-      className="relative overflow-x-clip bg-[#FFFFFF] py-24 lg:py-32"
+      className="relative overflow-x-clip bg-gradient-to-b from-[#FFFFFF] via-[#FFFDFD] to-[#FCF7F8] py-24 lg:py-32"
     >
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         {/* Header & Filters */}
@@ -107,7 +107,7 @@ export function MenuShowcase({ onOpenEnquiry }: MenuShowcaseProps) {
               >
                 {/* Left Sticky Photo Card */}
                 <div className="lg:sticky lg:top-24 lg:col-span-5">
-                  <div className="overflow-hidden rounded-3xl bg-[#FCF9F4] p-3 shadow-[0_18px_45px_-18px_rgba(46,32,28,0.1)]">
+                  <div className="overflow-hidden rounded-3xl bg-gradient-to-b from-[#FCF9F4] to-[#FAF2F4] p-3 shadow-[0_18px_45px_-18px_rgba(46,32,28,0.1)]">
                     <div className="aspect-[4/3] overflow-hidden rounded-2xl bg-[#FAF0F2]">
                       <img
                         src={editorial.image}
@@ -122,7 +122,7 @@ export function MenuShowcase({ onOpenEnquiry }: MenuShowcaseProps) {
                       <h3 className="mt-1 font-serif text-3xl font-normal text-[#2E201C]">
                         {category}
                       </h3>
-                      <p className="mt-2 text-sm font-light leading-relaxed text-[#6E5B55]">
+                      <p className="mt-2 text-[13.5px] font-light leading-relaxed text-[#6E5B55]">
                         {editorial.caption}
                       </p>
                     </div>
@@ -142,7 +142,7 @@ export function MenuShowcase({ onOpenEnquiry }: MenuShowcaseProps) {
                     return (
                       <ScrollReveal key={item.id} delayMs={Math.min(idx * 55, 220)}>
                         <article
-                          className="rounded-3xl bg-[#FCF9F4] p-6 shadow-[0_8px_24px_-14px_rgba(46,32,28,0.08)] transition-all duration-200 hover:bg-[#FAF0F2]/75 sm:p-7"
+                          className="rounded-3xl bg-gradient-to-br from-[#FCF9F4] to-[#FAF2F4]/80 p-6 shadow-[0_8px_24px_-14px_rgba(46,32,28,0.08)] transition-all duration-200 hover:from-[#FAF0F2] hover:to-[#F7EAE8] sm:p-7"
                         >
                         <div className="flex items-start justify-between gap-4">
                           <div className="flex items-center gap-2.5">
@@ -184,7 +184,7 @@ export function MenuShowcase({ onOpenEnquiry }: MenuShowcaseProps) {
                           {item.name}
                         </h4>
 
-                        <p className="mt-1.5 text-sm font-light leading-relaxed text-[#6E5B55]">
+                        <p className="mt-1.5 text-[13.5px] font-light leading-relaxed text-[#6E5B55]">
                           {item.notes}
                         </p>
 

@@ -10,7 +10,7 @@ export function SignatureCakes({ onOpenEnquiry }: SignatureCakesProps) {
   return (
     <section
       id="signatures"
-      className="relative overflow-x-clip bg-[#FFFFFF] py-24 lg:py-32"
+      className="relative overflow-x-clip bg-gradient-to-b from-[#FFFFFF] via-[#FCF9F6] to-[#FAF2F3] py-24 lg:py-32"
     >
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
@@ -23,7 +23,7 @@ export function SignatureCakes({ onOpenEnquiry }: SignatureCakesProps) {
               <span className="italic text-[#A0626C]">Celebration Cakes</span>
             </h2>
           </div>
-          <p className="max-w-sm text-sm font-light leading-relaxed text-[#6E5B55]">
+          <p className="max-w-sm text-[13.5px] font-light leading-relaxed text-[#6E5B55]">
             Baked fresh to order without heavy fondant—decorated with macarons,
             fresh flowers, and nut flours. Ask in store about Jackfruit,
             Rasamalai, and handmade chocolates too.
@@ -34,7 +34,7 @@ export function SignatureCakes({ onOpenEnquiry }: SignatureCakesProps) {
           {SIGNATURE_CAKES.map((cake, idx) => (
             <ScrollReveal key={cake.id} delayMs={idx * 90}>
             <article
-              className="group flex h-full flex-col justify-between overflow-hidden rounded-3xl bg-[#FCF9F4] shadow-[0_16px_42px_-18px_rgba(46,32,28,0.1)]"
+              className="group flex h-full flex-col justify-between overflow-hidden rounded-3xl bg-gradient-to-b from-[#FCF9F4] to-[#FAF2F4]/90 shadow-[0_16px_42px_-18px_rgba(46,32,28,0.1)]"
             >
               <div>
                 <div className="relative aspect-[4/5] overflow-hidden bg-[#FAF0F2]">
@@ -55,7 +55,7 @@ export function SignatureCakes({ onOpenEnquiry }: SignatureCakesProps) {
                   <h3 className="mt-2 font-serif text-3xl font-normal text-[#2E201C]">
                     {cake.title}
                   </h3>
-                  <p className="mt-3 text-sm font-light leading-relaxed text-[#6E5B55]">
+                  <p className="mt-3 text-[13.5px] font-light leading-relaxed text-[#6E5B55]">
                     {cake.description}
                   </p>
                 </div>

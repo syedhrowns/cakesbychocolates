@@ -21,7 +21,7 @@ export function CupcakeBar({ onOpenEnquiry }: CupcakeBarProps) {
   return (
     <section
       id="cupcakes"
-      className="relative overflow-x-clip bg-gradient-to-br from-[#FDF7F8] via-[#FAF0F2] to-[#F7F3EC] py-24 lg:py-32"
+      className="relative overflow-x-clip bg-gradient-to-br from-[#FDF6F8] via-[#FAF0F2] to-[#F6ECEA] py-24 lg:py-32"
     >
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         <div className="mb-12 max-w-2xl">
@@ -32,7 +32,7 @@ export function CupcakeBar({ onOpenEnquiry }: CupcakeBarProps) {
             Build Your Own{' '}
             <span className="italic text-[#A0626C]">Cupcake</span>
           </h2>
-          <p className="mt-4 text-sm font-light leading-relaxed text-[#6E5B55] sm:text-base">
+          <p className="mt-4 max-w-xl text-sm font-light leading-relaxed text-[#6E5B55]">
             Pick your favorite sponge base, whipped chocolate mousse topping,
             and rich sauce dripping—made fresh at our Siddhapudur counter.
           </p>
@@ -235,7 +235,7 @@ export function CupcakeBar({ onOpenEnquiry }: CupcakeBarProps) {
               <button
                 type="button"
                 onClick={handleEnquireCupcakes}
-                className="inline-flex shrink-0 items-center justify-center gap-2.5 rounded-full bg-[#8C525C] px-7 py-3.5 text-xs font-medium text-[#FFFFFF] transition-colors hover:bg-[#2E201C]"
+                className="inline-flex shrink-0 items-center justify-center gap-2.5 rounded-full bg-gradient-to-r from-[#8C525C] to-[#A0626C] px-7 py-3.5 text-xs font-medium text-[#FFFFFF] transition-all hover:from-[#2E201C] hover:to-[#45312B]"
               >
                 <MessageSquare className="h-3.5 w-3.5" />
                 <span>Enquire for Cupcakes</span>
