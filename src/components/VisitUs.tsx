@@ -164,7 +164,7 @@ export function VisitUs({ onOpenEnquiry }: VisitUsProps) {
                   href={`https://wa.me/${BUSINESS_INFO.whatsappNumber}`}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center gap-2 rounded-full bg-[#FFFFFF] px-5 py-3 text-xs font-medium text-[#261411] shadow-sm ring-1 ring-[#261411]/8 transition-colors hover:bg-[#FCEFF1] hover:text-[#A41628]"
+                  className="inline-flex items-center gap-2 rounded-full bg-[#FFFFFF] px-5 py-3 text-xs font-medium text-[#261411] shadow-sm ring-1 ring-[#261411]/10 transition-colors hover:bg-[#FCEFF1] hover:text-[#A41628]"
                 >
                   <MessageCircle className="h-3.5 w-3.5 text-[#A41628]" />
                   <span>WhatsApp</span>

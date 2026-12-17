@@ -84,7 +84,7 @@ export function MenuShowcase({ onOpenEnquiry }: MenuShowcaseProps) {
                   className={`shrink-0 whitespace-nowrap rounded-full px-5 py-2 text-xs font-medium transition-all duration-200 ${
                     active
                       ? 'bg-gradient-to-r from-[#C81B32] to-[#981324] text-[#FFFFFF] shadow-sm'
-                      : 'bg-[#FFF5F6] text-[#5E4642] ring-1 ring-[#261411]/8 hover:bg-[#FCEFF1] hover:text-[#261411]'
+                      : 'bg-[#FFF5F6] text-[#5E4642] ring-1 ring-[#261411]/10 hover:bg-[#FCEFF1] hover:text-[#261411]'
                   }`}
                 >
                   {category === 'All' ? 'All Items' : category}
